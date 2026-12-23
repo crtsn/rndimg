@@ -31,6 +31,11 @@
       "custom_domain": true
     },
     {
+      "pattern": "xn--ki8h.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
       "pattern": "xn--rv9h.338959.xyz",
       "zone_name": "338959.xyz",
       "custom_domain": true
