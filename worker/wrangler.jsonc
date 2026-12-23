@@ -131,6 +131,11 @@
       "pattern": "xn--5k8h.338959.xyz",
       "zone_name": "338959.xyz",
       "custom_domain": true
+    },
+    {
+      "pattern": "xn--dl8h.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
     }
   ]
 }

@@ -6,7 +6,7 @@ import createSpeechModule from './speech.js';
 import { ArrayBufferTarget, Muxer } from 'webm-muxer';
 
 const AUDIO_HOSTS = new Set(['xn--dv8h', 'xn--k18h', 'xn--pp8h']);
-const CAMERA_HOST = 'xn--5k8h';
+const CAMERA_HOSTS = new Set(['xn--5k8h', 'xn--dl8h']);
 const EMOJI_HOSTS = new Set(['emoji', 'emojis', 'emote', 'emotes']);
 const MAX_AUDIO_CHARACTERS = 24;
 const MAX_MEMOIZED_VIDEOS = 64;
@@ -101,7 +101,7 @@ export default {
       if (response.status === 200) return response;
     }
 
-    const availableEmotes = host.split('.').includes(CAMERA_HOST) ? animatedEmotes : emote_ids;
+    const availableEmotes = host.split('.').some(label => CAMERA_HOSTS.has(label)) ? animatedEmotes : emote_ids;
 
     // 4. Deterministic "Random" based on path seed
     const seed = await getSeed(fullPathStr.slice(0, 8));
