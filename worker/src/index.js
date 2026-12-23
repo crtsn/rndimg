@@ -1,4 +1,4 @@
-import emote_ids from './emote_ids.json';
+import guilds from './guilds.json';
 import audioAssets from './audio_assets.json';
 import speechWasm from './speech.wasm';
 import createSpeechModule from './speech.js';
@@ -6,6 +6,7 @@ import { ArrayBufferTarget, Muxer } from 'webm-muxer';
 
 const AUDIO_HOSTS = new Set(['xn--dv8h', 'xn--k18h', 'xn--pp8h']);
 const CAMERA_HOST = 'xn--5k8h';
+const EMOJI_HOSTS = new Set(['emoji', 'emojis', 'emote', 'emotes']);
 const MAX_AUDIO_CHARACTERS = 24;
 const MAX_MEMOIZED_VIDEOS = 64;
 const AUDIO_PACKET_MICROSECONDS = 40000;
@@ -18,7 +19,11 @@ const DIGIT_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seve
 const TEEN_WORDS = ['ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
 const TENS_WORDS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
 const carrotFrame = decodeBase64(audioAssets.video);
+const emote_ids = buildEmotePool();
+const routedEmotesById = new Map(emote_ids.map(emote => [emote.id, emote]));
 const animatedEmotes = emote_ids.filter(emote => emote.animated);
+const namedEmotes = [...emote_ids].sort((a, b) => b.routeName.length - a.routeName.length);
+const emojiListHtml = buildEmojiListHtml();
 const opusDecoderConfig = {
   decoderConfig: {
     codec: 'opus',
@@ -76,6 +81,10 @@ export default {
       return serveSpeechVideo(request, url, path, ctx);
     }
 
+    if (isEmojiHost(host)) {
+      return serveEmoji(request, path);
+    }
+
     // 2. Root redirect
     if (path === "") {
       const randomString = Array.from({ length: 16 }, () =>
@@ -103,6 +112,134 @@ export default {
     return fetchDiscordEmote(emote.id, emote.animated, true, availableEmotes);
   }
 };
+
+async function serveEmoji(request, path) {
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
+    return new Response('Method not allowed', {
+      status: 405,
+      headers: { 'Allow': 'GET, HEAD' }
+    });
+  }
+
+  let value;
+  try {
+    value = decodeURIComponent(path);
+  } catch {
+    return new Response('Invalid emoji name', { status: 400 });
+  }
+
+  if (value === '') return serveEmojiList(request, 200);
+
+  if (/^\d+$/.test(value)) {
+    const knownEmote = emote_ids.find(emote => emote.id === value);
+    const response = await fetchDiscordEmote(value, knownEmote?.animated ?? false);
+    return response.status === 404 ? serveEmojiList(request, 404) : response;
+  }
+
+  const lowerValue = value.toLowerCase();
+  const emote = namedEmotes.find(candidate => lowerValue.startsWith(candidate.routeName.toLowerCase()));
+  if (!emote) return serveEmojiList(request, 404);
+
+  const response = await fetchDiscordEmote(emote.id, emote.animated);
+  return response.status === 404 ? serveEmojiList(request, 404) : response;
+}
+
+function serveEmojiList(request, status) {
+  return new Response(request.method === 'HEAD' ? null : emojiListHtml, {
+    status,
+    headers: {
+      'Content-Type': 'text/html; charset=utf-8',
+      'Cache-Control': 'public, max-age=300',
+      'X-Content-Type-Options': 'nosniff'
+    }
+  });
+}
+
+function buildEmojiListHtml() {
+  const sections = [...guilds]
+    .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }))
+    .map(guild => {
+      const links = [...guild.emojis]
+        .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }))
+        .map(emote => {
+          const routeName = routedEmotesById.get(emote.id)?.routeName ?? emote.name;
+          const previewUrl = getDiscordEmoteUrl(emote.id, emote.animated, 96).replace('&', '&amp;');
+          const nameUrl = `/${encodeURIComponent(routeName)}`;
+          const alias = routeName === emote.name ? '' : `<span class="alias">route: ${escapeHtml(routeName)}</span>`;
+          return `<li><a class="preview" href="${nameUrl}"><img src="${previewUrl}" alt="" width="48" height="48" loading="lazy"></a><div><span>${escapeHtml(emote.name)}</span>${alias}<span class="id">${emote.id}</span></div></li>`;
+        })
+        .join('');
+      const icon = guild.icon
+        ? `<img class="guild-icon" src="${escapeHtml(guild.icon)}" alt="" width="64" height="64" loading="lazy">`
+        : '';
+      return `<section><header>${icon}<div><h2>${escapeHtml(guild.name)}</h2><span>${guild.emojis.length} emojis</span></div></header><ul>${links}</ul></section>`;
+    })
+    .join('');
+  return `<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emoji list</title>
+<style>
+  body { max-width: 72rem; margin: 2rem auto; padding: 0 1rem; font: 16px/1.5 monospace; }
+  section { margin: 3rem 0; }
+  header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+  h2 { margin: 0; }
+  header span { color: #666; }
+  .guild-icon { border-radius: 20%; object-fit: cover; }
+  ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: .75rem; padding: 0; list-style: none; }
+  li { display: flex; align-items: center; gap: .75rem; min-width: 0; }
+  .preview { display: flex; flex: 0 0 48px; }
+  li div { display: flex; min-width: 0; flex-direction: column; overflow-wrap: anywhere; user-select: text; }
+  .id { color: #666; font-size: .75rem; }
+  .alias { color: #805500; font-size: .75rem; }
+  img { object-fit: contain; }
+</style>
+<h1>Emoji list</h1>
+<p>${emote_ids.length} known emojis from ${guilds.length} servers. Open one by name or ID.</p>
+${sections}
+</html>`;
+}
+
+function buildEmotePool() {
+  const ids = new Set();
+  const nameCounts = new Map();
+  const emotes = [];
+
+  for (const guild of guilds) {
+    for (const emote of guild.emojis) {
+      if (ids.has(emote.id)) continue;
+      ids.add(emote.id);
+
+      const key = emote.name.toLowerCase();
+      const collisionIndex = nameCounts.get(key) ?? 0;
+      nameCounts.set(key, collisionIndex + 1);
+      emotes.push({
+        ...emote,
+        routeName: collisionIndex === 0 ? emote.name : `${emote.name}~${collisionIndex}`
+      });
+    }
+  }
+
+  return emotes;
+}
+
+function isEmojiHost(host) {
+  const labels = host.split('.');
+  return EMOJI_HOSTS.has(labels[0]) ||
+    (labels[0] === 'xn--use-k113bda' && (labels[1] === 'emoji' || labels[1] === 'emote')) ||
+    (labels[0] === 'xn--here-4h63cea' && (labels[1] === 'emojis' || labels[1] === 'emotes'));
+}
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, character => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  })[character]);
+}
 
 async function serveSpeechVideo(request, url, path, ctx) {
   if (request.method !== 'GET' && request.method !== 'HEAD') {
@@ -303,8 +440,7 @@ function respondWithVideo(request, buffer, sourceHeaders) {
  * @param {Array} pool - The filtered pool to pick from if fallback is needed
  */
 async function fetchDiscordEmote(id, animated, allowFallback = false, pool = emote_ids) {
-  const format = animated ? "gif" : "webp";
-  const discordUrl = `https://cdn.discordapp.com/emojis/${id}.${format}?size=96&animated=${animated}`;
+  const discordUrl = getDiscordEmoteUrl(id, animated);
 
   let response = await fetch(discordUrl, {
     headers: {
@@ -324,6 +460,11 @@ async function fetchDiscordEmote(id, animated, allowFallback = false, pool = emo
   newResponse.headers.set("Expires", "0");
 
   return newResponse;
+}
+
+function getDiscordEmoteUrl(id, animated, size = 256) {
+  const format = animated ? 'gif' : 'webp';
+  return `https://cdn.discordapp.com/emojis/${id}.${format}?size=${size}&animated=${animated}`;
 }
 
 async function getSeed(str) {

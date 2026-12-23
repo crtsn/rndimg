@@ -1,0 +1,5492 @@
+[
+  {
+    "name": "Club Penger",
+    "id": "1487009932875272223",
+    "icon": "https://cdn.discordapp.com/icons/1487009932875272223/54b3e23e7977ebbc36cf27014124c900.png?size=128",
+    "emojis": [
+      {
+        "name": "Chadger",
+        "id": "1487138456886055063",
+        "animated": false
+      },
+      {
+        "name": "Ferrisger",
+        "id": "1503362325065764934",
+        "animated": false
+      },
+      {
+        "name": "Hackger",
+        "id": "1487138278636519574",
+        "animated": false
+      },
+      {
+        "name": "Laptopger",
+        "id": "1487138560468586586",
+        "animated": false
+      },
+      {
+        "name": "Penger",
+        "id": "1487138587148419122",
+        "animated": false
+      },
+      {
+        "name": "penger_thumbsup1",
+        "id": "1487138599961891067",
+        "animated": false
+      },
+      {
+        "name": "penger_thumbsup2",
+        "id": "1487138606886817923",
+        "animated": false
+      },
+      {
+        "name": "PengerHug",
+        "id": "1487138550544732410",
+        "animated": false
+      },
+      {
+        "name": "PengerTPose",
+        "id": "1487138326170566812",
+        "animated": false
+      },
+      {
+        "name": "PengerYap",
+        "id": "1487138639480623270",
+        "animated": true
+      },
+      {
+        "name": "Pengis",
+        "id": "1503362450509140028",
+        "animated": false
+      },
+      {
+        "name": "smug",
+        "id": "1489172598242807848",
+        "animated": false
+      },
+      {
+        "name": "Startleger",
+        "id": "1487138527291510784",
+        "animated": false
+      },
+      {
+        "name": "Suitger",
+        "id": "1487138508173869106",
+        "animated": false
+      },
+      {
+        "name": "uwu",
+        "id": "1505863338708566147",
+        "animated": false
+      },
+      {
+        "name": "Waitinger",
+        "id": "1487138353437474897",
+        "animated": false
+      }
+    ]
+  },
+  {
+    "name": "Penger Emoji Server",
+    "id": "1282346633945813095",
+    "icon": "https://cdn.discordapp.com/icons/1282346633945813095/54abffc98d8acd946c79567c2d57dcae.png?size=128",
+    "emojis": [
+      {
+        "name": "4dPenger",
+        "id": "1282463705803526154",
+        "animated": true
+      },
+      {
+        "name": "Aesthenger",
+        "id": "1284985856364384308",
+        "animated": false
+      },
+      {
+        "name": "Blenger",
+        "id": "1285900463325315133",
+        "animated": false
+      },
+      {
+        "name": "Clipenger",
+        "id": "1288898211175596163",
+        "animated": false
+      },
+      {
+        "name": "ComradePenger",
+        "id": "1286672694997160126",
+        "animated": true
+      },
+      {
+        "name": "Cookger",
+        "id": "1285691370568286299",
+        "animated": false
+      },
+      {
+        "name": "Criminalger",
+        "id": "1287165325892386916",
+        "animated": false
+      },
+      {
+        "name": "CyberPenger",
+        "id": "1287844396963725343",
+        "animated": false
+      },
+      {
+        "name": "Disger",
+        "id": "1287368451689545808",
+        "animated": false
+      },
+      {
+        "name": "FullCookgerSpoonBig",
+        "id": "1288852800284921917",
+        "animated": false
+      },
+      {
+        "name": "GNUPenger",
+        "id": "1287552135059341322",
+        "animated": false
+      },
+      {
+        "name": "Gonger",
+        "id": "1283363602488889364",
+        "animated": false
+      },
+      {
+        "name": "Guitarger",
+        "id": "1288105355326259313",
+        "animated": true
+      },
+      {
+        "name": "HDPenger",
+        "id": "1288898041385848946",
+        "animated": false
+      },
+      {
+        "name": "Holyger",
+        "id": "1287125310604578826",
+        "animated": false
+      },
+      {
+        "name": "Howdyger",
+        "id": "1286665108101267466",
+        "animated": false
+      },
+      {
+        "name": "Jetger",
+        "id": "1282428257945522197",
+        "animated": true
+      },
+      {
+        "name": "Kidger",
+        "id": "1285704027354562690",
+        "animated": false
+      },
+      {
+        "name": "Madger",
+        "id": "1287122223890694205",
+        "animated": false
+      },
+      {
+        "name": "Mineger",
+        "id": "1285671484962111569",
+        "animated": false
+      },
+      {
+        "name": "P_",
+        "id": "1282346893174640743",
+        "animated": false
+      },
+      {
+        "name": "Paintger",
+        "id": "1285899513386631293",
+        "animated": false
+      },
+      {
+        "name": "PBJPenger",
+        "id": "1289579451046432870",
+        "animated": true
+      },
+      {
+        "name": "Pe",
+        "id": "1282346724790239242",
+        "animated": false
+      },
+      {
+        "name": "Peng",
+        "id": "1282346737759158352",
+        "animated": false
+      },
+      {
+        "name": "Pengachu",
+        "id": "1285665381012340807",
+        "animated": false
+      },
+      {
+        "name": "Penganger",
+        "id": "1284144545726205952",
+        "animated": false
+      },
+      {
+        "name": "Penger",
+        "id": "1287797166961725440",
+        "animated": false
+      },
+      {
+        "name": "penger_amaze",
+        "id": "1296784755395661864",
+        "animated": true
+      },
+      {
+        "name": "PengerAndSon",
+        "id": "1285704069440339989",
+        "animated": false
+      },
+      {
+        "name": "PengerCoin",
+        "id": "1288128673735774350",
+        "animated": false
+      },
+      {
+        "name": "PengerFront",
+        "id": "1282391127789539381",
+        "animated": false
+      },
+      {
+        "name": "PengerGiga",
+        "id": "1283824187160662137",
+        "animated": false
+      },
+      {
+        "name": "PengerHeart",
+        "id": "1288588071847071888",
+        "animated": false
+      },
+      {
+        "name": "PengerHug",
+        "id": "1289581342589456495",
+        "animated": false
+      },
+      {
+        "name": "PengerMagic",
+        "id": "1309451732262191104",
+        "animated": true
+      },
+      {
+        "name": "PengerNote",
+        "id": "1287535725042204796",
+        "animated": false
+      },
+      {
+        "name": "PengerStatue",
+        "id": "1288193467251687488",
+        "animated": false
+      },
+      {
+        "name": "PengerStream",
+        "id": "1287174530963341333",
+        "animated": false
+      },
+      {
+        "name": "PengerThumbsUp1",
+        "id": "1285235694272254058",
+        "animated": false
+      },
+      {
+        "name": "PengerThumbsUp2",
+        "id": "1285235701092188213",
+        "animated": false
+      },
+      {
+        "name": "Pengramming",
+        "id": "1284147853295485008",
+        "animated": false
+      },
+      {
+        "name": "Pinker",
+        "id": "1285228058994806807",
+        "animated": false
+      },
+      {
+        "name": "Pipler",
+        "id": "1285237468446064701",
+        "animated": false
+      },
+      {
+        "name": "PlanetPenger",
+        "id": "1282391799364845688",
+        "animated": true
+      },
+      {
+        "name": "Pogger",
+        "id": "1420742735303933972",
+        "animated": true
+      },
+      {
+        "name": "Policeger",
+        "id": "1287163602838487160",
+        "animated": false
+      },
+      {
+        "name": "Ponger",
+        "id": "1282346837289730148",
+        "animated": false
+      },
+      {
+        "name": "PongerMagic",
+        "id": "1282394982556242051",
+        "animated": true
+      },
+      {
+        "name": "PongerWizard",
+        "id": "1282346844818636801",
+        "animated": false
+      },
+      {
+        "name": "Rockhopger",
+        "id": "1288831546056380528",
+        "animated": false
+      },
+      {
+        "name": "ScientistPenger",
+        "id": "1287122235831750697",
+        "animated": false
+      },
+      {
+        "name": "ScientistPenger",
+        "id": "1287128930041725050",
+        "animated": true
+      },
+      {
+        "name": "ScientistPengerFlask",
+        "id": "1287122936506876005",
+        "animated": false
+      },
+      {
+        "name": "SmoothPenger",
+        "id": "1282346752506204291",
+        "animated": false
+      },
+      {
+        "name": "SmoothPengernal",
+        "id": "1282346758701191219",
+        "animated": false
+      },
+      {
+        "name": "Spinger",
+        "id": "1400602484585664634",
+        "animated": true
+      },
+      {
+        "name": "SuperPenger",
+        "id": "1287727634876207157",
+        "animated": false
+      },
+      {
+        "name": "Swagger",
+        "id": "1287161249590935583",
+        "animated": false
+      },
+      {
+        "name": "Swenger",
+        "id": "1282426040073060352",
+        "animated": false
+      },
+      {
+        "name": "Teacarger",
+        "id": "1288186489779519528",
+        "animated": true
+      },
+      {
+        "name": "Teager",
+        "id": "1288181051306279004",
+        "animated": true
+      },
+      {
+        "name": "TeagerExtraHot",
+        "id": "1288181508980342895",
+        "animated": true
+      },
+      {
+        "name": "Toiletger",
+        "id": "1285665406681612362",
+        "animated": true
+      },
+      {
+        "name": "Tracger",
+        "id": "1283901934658388070",
+        "animated": true
+      },
+      {
+        "name": "UVPenger",
+        "id": "1287797947089682553",
+        "animated": false
+      }
+    ]
+  },
+  {
+    "name": "Penger Emoji Server 2",
+    "id": "1288900787698929767",
+    "icon": "https://cdn.discordapp.com/icons/1288900787698929767/c86a3f9ac8f345b3f112daa620230d53.png?size=128",
+    "emojis": [
+      {
+        "name": "18Plusger",
+        "id": "1289271124995346523",
+        "animated": false
+      },
+      {
+        "name": "aseprite",
+        "id": "1293872940592398337",
+        "animated": false
+      },
+      {
+        "name": "Baldger",
+        "id": "1291404372357419019",
+        "animated": false
+      },
+      {
+        "name": "Bluntger",
+        "id": "1290287615706267709",
+        "animated": true
+      },
+      {
+        "name": "CameoPenguin",
+        "id": "1296070172918157354",
+        "animated": false
+      },
+      {
+        "name": "Capger",
+        "id": "1291873895623819407",
+        "animated": false
+      },
+      {
+        "name": "CapgerSaysTransRights",
+        "id": "1291875322861453322",
+        "animated": false
+      },
+      {
+        "name": "Clownger",
+        "id": "1294543389588590592",
+        "animated": false
+      },
+      {
+        "name": "Coffeeger",
+        "id": "1293852606321524756",
+        "animated": false
+      },
+      {
+        "name": "Colorger",
+        "id": "1293182088115257344",
+        "animated": true
+      },
+      {
+        "name": "Demureger",
+        "id": "1290967352715776022",
+        "animated": false
+      },
+      {
+        "name": "Doomger",
+        "id": "1292967374621769780",
+        "animated": false
+      },
+      {
+        "name": "Faxger",
+        "id": "1292081616059109468",
+        "animated": false
+      },
+      {
+        "name": "Fishger",
+        "id": "1293901249384550410",
+        "animated": true
+      },
+      {
+        "name": "Flashbang",
+        "id": "1292466105662836877",
+        "animated": true
+      },
+      {
+        "name": "Ghostyger",
+        "id": "1291046659844997170",
+        "animated": false
+      },
+      {
+        "name": "Grubenger",
+        "id": "1290582953268613160",
+        "animated": false
+      },
+      {
+        "name": "Hoodger",
+        "id": "1293604025421267045",
+        "animated": false
+      },
+      {
+        "name": "Jonkger",
+        "id": "1295471269176676423",
+        "animated": false
+      },
+      {
+        "name": "Knightger",
+        "id": "1293869831367426059",
+        "animated": false
+      },
+      {
+        "name": "Laptopger",
+        "id": "1289147337427521567",
+        "animated": false
+      },
+      {
+        "name": "libresprite",
+        "id": "1293872953725030411",
+        "animated": false
+      },
+      {
+        "name": "Malger",
+        "id": "1295310972625358901",
+        "animated": false
+      },
+      {
+        "name": "Michaelger",
+        "id": "1293244214066286683",
+        "animated": false
+      },
+      {
+        "name": "Momger",
+        "id": "1293538478562349056",
+        "animated": false
+      },
+      {
+        "name": "Nerdger",
+        "id": "1296744792708874261",
+        "animated": false
+      },
+      {
+        "name": "NinjaPenger",
+        "id": "1295415713564983326",
+        "animated": false
+      },
+      {
+        "name": "NuclearPenger",
+        "id": "1289455964612857929",
+        "animated": true
+      },
+      {
+        "name": "Ovalger",
+        "id": "1296070695897534504",
+        "animated": false
+      },
+      {
+        "name": "Partyger",
+        "id": "1290941570484277249",
+        "animated": false
+      },
+      {
+        "name": "PartygerA",
+        "id": "1290961738719821874",
+        "animated": true
+      },
+      {
+        "name": "PengerCoinA",
+        "id": "1295356470304575569",
+        "animated": true
+      },
+      {
+        "name": "PengerIn3D",
+        "id": "1291414048021413918",
+        "animated": false
+      },
+      {
+        "name": "PengerMD",
+        "id": "1296856704990056601",
+        "animated": false
+      },
+      {
+        "name": "PengerNumberOne",
+        "id": "1290938668164321290",
+        "animated": false
+      },
+      {
+        "name": "PengerRanger",
+        "id": "1293284696914002012",
+        "animated": false
+      },
+      {
+        "name": "PengerSeller",
+        "id": "1289599894440378389",
+        "animated": false
+      },
+      {
+        "name": "PengerSilverfoot",
+        "id": "1294667915395731567",
+        "animated": false
+      },
+      {
+        "name": "PengKisser",
+        "id": "1289870859733041184",
+        "animated": false
+      },
+      {
+        "name": "PongarTheBarbarian",
+        "id": "1293887330142392330",
+        "animated": false
+      },
+      {
+        "name": "Presentger",
+        "id": "1290938679828676618",
+        "animated": false
+      },
+      {
+        "name": "Queenger",
+        "id": "1295842546307829861",
+        "animated": false
+      },
+      {
+        "name": "Redger",
+        "id": "1293173194122985483",
+        "animated": false
+      },
+      {
+        "name": "Richger",
+        "id": "1297862562217721867",
+        "animated": false
+      },
+      {
+        "name": "SailorMoonger",
+        "id": "1295792177175334922",
+        "animated": false
+      },
+      {
+        "name": "Soupger",
+        "id": "1290977765390024736",
+        "animated": false
+      },
+      {
+        "name": "Spainger",
+        "id": "1289947622571773973",
+        "animated": false
+      },
+      {
+        "name": "Spillger",
+        "id": "1290977779038425098",
+        "animated": false
+      },
+      {
+        "name": "Sponger",
+        "id": "1291301928483160065",
+        "animated": false
+      },
+      {
+        "name": "Startleger",
+        "id": "1291021721129975861",
+        "animated": false
+      },
+      {
+        "name": "Stronger",
+        "id": "1295733274504855563",
+        "animated": false
+      },
+      {
+        "name": "Suitger",
+        "id": "1291301072991813653",
+        "animated": false
+      },
+      {
+        "name": "SuitgerWalk",
+        "id": "1291276149632143392",
+        "animated": true
+      },
+      {
+        "name": "TakeoutCoffeeger",
+        "id": "1293858866831953930",
+        "animated": false
+      },
+      {
+        "name": "Transparencenger",
+        "id": "1291420596911214642",
+        "animated": false
+      },
+      {
+        "name": "Turkger",
+        "id": "1293534406669242378",
+        "animated": true
+      },
+      {
+        "name": "TwitchPenger",
+        "id": "1297575856398405755",
+        "animated": false
+      },
+      {
+        "name": "Tympenger",
+        "id": "1291869887236673547",
+        "animated": true
+      },
+      {
+        "name": "Tympenger",
+        "id": "1291883420250669129",
+        "animated": false
+      }
+    ]
+  },
+  {
+    "name": "Penger Emoji Server 3",
+    "id": "1297862846482219018",
+    "icon": "https://cdn.discordapp.com/icons/1297862846482219018/ad6f95f92205cd8178fdc0d6f4a811ec.png?size=128",
+    "emojis": [
+      {
+        "name": "Beholdger",
+        "id": "1299114523462074420",
+        "animated": true
+      },
+      {
+        "name": "Blueskyger",
+        "id": "1302029821555249276",
+        "animated": false
+      },
+      {
+        "name": "BlueWolologer",
+        "id": "1301603850750267452",
+        "animated": false
+      },
+      {
+        "name": "Cryger",
+        "id": "1303305854187212882",
+        "animated": false
+      },
+      {
+        "name": "CrygerBlood",
+        "id": "1303308442202669067",
+        "animated": false
+      },
+      {
+        "name": "CrygerChernobyl",
+        "id": "1303311148807884880",
+        "animated": false
+      },
+      {
+        "name": "Cyberger",
+        "id": "1300083884305813524",
+        "animated": false
+      },
+      {
+        "name": "DarthPenger",
+        "id": "1301529905825058856",
+        "animated": false
+      },
+      {
+        "name": "Deadger",
+        "id": "1298284185869484073",
+        "animated": false
+      },
+      {
+        "name": "EvilCyberger",
+        "id": "1300083889817260062",
+        "animated": false
+      },
+      {
+        "name": "Factoryger",
+        "id": "1297875340164861993",
+        "animated": false
+      },
+      {
+        "name": "Fatger",
+        "id": "1299112818381033544",
+        "animated": false
+      },
+      {
+        "name": "Ferrisger",
+        "id": "1301987940955852841",
+        "animated": false
+      },
+      {
+        "name": "Frankenpenger",
+        "id": "1301634183571177512",
+        "animated": false
+      },
+      {
+        "name": "Geniusger",
+        "id": "1298268219345342495",
+        "animated": false
+      },
+      {
+        "name": "Ghostger",
+        "id": "1301624789047181322",
+        "animated": true
+      },
+      {
+        "name": "Goldger",
+        "id": "1301508501838757908",
+        "animated": false
+      },
+      {
+        "name": "Gopnikger",
+        "id": "1298984854502768761",
+        "animated": false
+      },
+      {
+        "name": "Gunger",
+        "id": "1301143405564268575",
+        "animated": false
+      },
+      {
+        "name": "Heisenberger",
+        "id": "1300453268048056401",
+        "animated": false
+      },
+      {
+        "name": "JonathanBPenger",
+        "id": "1299125977867223154",
+        "animated": false
+      },
+      {
+        "name": "LuckOThePenger",
+        "id": "1312308859037155338",
+        "animated": false
+      },
+      {
+        "name": "Millhouseger",
+        "id": "1301896614000070687",
+        "animated": false
+      },
+      {
+        "name": "missing_on_pointger",
+        "id": "1302261354769416243",
+        "animated": false
+      },
+      {
+        "name": "Moustacheger",
+        "id": "1299114474438918235",
+        "animated": false
+      },
+      {
+        "name": "Officerger",
+        "id": "1301160605146681416",
+        "animated": true
+      },
+      {
+        "name": "Oldger",
+        "id": "1300791122829901844",
+        "animated": false
+      },
+      {
+        "name": "PengerAndaluz",
+        "id": "1298269173960675378",
+        "animated": false
+      },
+      {
+        "name": "PengerByDimitri",
+        "id": "1300826102633074710",
+        "animated": false
+      },
+      {
+        "name": "PengerByDimitriColor",
+        "id": "1300830793660370964",
+        "animated": false
+      },
+      {
+        "name": "PengerByMaria",
+        "id": "1299792327736295444",
+        "animated": false
+      },
+      {
+        "name": "PengerByRexim",
+        "id": "1300226213264228352",
+        "animated": false
+      },
+      {
+        "name": "PengerClose",
+        "id": "1301159775148703774",
+        "animated": false
+      },
+      {
+        "name": "PengerGodsTemple",
+        "id": "1299125687713792100",
+        "animated": false
+      },
+      {
+        "name": "PengerH",
+        "id": "1298261298580164710",
+        "animated": false
+      },
+      {
+        "name": "PengerTPose",
+        "id": "1302028457617657926",
+        "animated": false
+      },
+      {
+        "name": "Penghost",
+        "id": "1301634196409942057",
+        "animated": false
+      },
+      {
+        "name": "RedWolologer",
+        "id": "1301603841749417984",
+        "animated": false
+      },
+      {
+        "name": "Rubyger",
+        "id": "1303099849335504928",
+        "animated": false
+      },
+      {
+        "name": "Samiger",
+        "id": "1299114511030161530",
+        "animated": false
+      },
+      {
+        "name": "Seniorger",
+        "id": "1300798754764361771",
+        "animated": false
+      },
+      {
+        "name": "Skeleger",
+        "id": "1301634190093320274",
+        "animated": false
+      },
+      {
+        "name": "SkiFreeger",
+        "id": "1308292767826448394",
+        "animated": false
+      },
+      {
+        "name": "Sleepger",
+        "id": "1298407194873692244",
+        "animated": true
+      },
+      {
+        "name": "Sonarqubeger",
+        "id": "1302953156946296852",
+        "animated": false
+      },
+      {
+        "name": "Susger",
+        "id": "1298932170236366868",
+        "animated": false
+      },
+      {
+        "name": "Tuxger",
+        "id": "1299129936715448411",
+        "animated": false
+      },
+      {
+        "name": "Urinalger",
+        "id": "1298331491935195229",
+        "animated": false
+      },
+      {
+        "name": "Waitinger",
+        "id": "1298329318556041307",
+        "animated": false
+      },
+      {
+        "name": "Weezger",
+        "id": "1299273751606591539",
+        "animated": false
+      },
+      {
+        "name": "Wrightger",
+        "id": "1301992152473276569",
+        "animated": false
+      },
+      {
+        "name": "Younger",
+        "id": "1300772425730097202",
+        "animated": false
+      },
+      {
+        "name": "Zombieger",
+        "id": "1301867927707975701",
+        "animated": false
+      }
+    ]
+  },
+  {
+    "name": "Penger Emoji Server 4",
+    "id": "1303309099127017493",
+    "icon": "https://cdn.discordapp.com/icons/1303309099127017493/6b7ec365156e1f5f255dcc847d9164bd.png?size=128",
+    "emojis": [
+      {
+        "name": "9to5ger",
+        "id": "1304559982083047515",
+        "animated": false
+      },
+      {
+        "name": "Adelieger",
+        "id": "1304394004238041118",
+        "animated": false
+      },
+      {
+        "name": "AdobePeng",
+        "id": "1306946083301359616",
+        "animated": false
+      },
+      {
+        "name": "BeOSger",
+        "id": "1310238689649102919",
+        "animated": false
+      },
+      {
+        "name": "BFDIger",
+        "id": "1310238676072267806",
+        "animated": false
+      },
+      {
+        "name": "Chadger",
+        "id": "1310240646858276884",
+        "animated": false
+      },
+      {
+        "name": "Chadger2",
+        "id": "1310238705348378694",
+        "animated": false
+      },
+      {
+        "name": "Chillger",
+        "id": "1310398515293458522",
+        "animated": false
+      },
+      {
+        "name": "ChillPinker",
+        "id": "1311998728768327680",
+        "animated": false
+      },
+      {
+        "name": "Clippyger",
+        "id": "1310238631155466301",
+        "animated": false
+      },
+      {
+        "name": "Copeger",
+        "id": "1304033925177413783",
+        "animated": false
+      },
+      {
+        "name": "Corpoger",
+        "id": "1308394690390790164",
+        "animated": false
+      },
+      {
+        "name": "DedMorozger",
+        "id": "1307025885056073808",
+        "animated": false
+      },
+      {
+        "name": "Developerger",
+        "id": "1308394706476077076",
+        "animated": false
+      },
+      {
+        "name": "Fireger",
+        "id": "1308397014152908811",
+        "animated": false
+      },
+      {
+        "name": "flag_pn",
+        "id": "1304035825264365578",
+        "animated": false
+      },
+      {
+        "name": "Floppyger",
+        "id": "1310238646632316939",
+        "animated": false
+      },
+      {
+        "name": "Githubger",
+        "id": "1304395466426814474",
+        "animated": false
+      },
+      {
+        "name": "Gokuger",
+        "id": "1305842190051704873",
+        "animated": false
+      },
+      {
+        "name": "Hackger",
+        "id": "1304061107983351829",
+        "animated": false
+      },
+      {
+        "name": "Ideager",
+        "id": "1303632555886776351",
+        "animated": false
+      },
+      {
+        "name": "LittlePeng",
+        "id": "1306185870734266388",
+        "animated": false
+      },
+      {
+        "name": "Luigiger",
+        "id": "1303667326410948618",
+        "animated": false
+      },
+      {
+        "name": "Marioger",
+        "id": "1303667341254594641",
+        "animated": false
+      },
+      {
+        "name": "Moominger",
+        "id": "1311312694636183634",
+        "animated": false
+      },
+      {
+        "name": "Nuggetger",
+        "id": "1306225476221800548",
+        "animated": false
+      },
+      {
+        "name": "Pengario",
+        "id": "1306016910051381378",
+        "animated": false
+      },
+      {
+        "name": "PengerBeak",
+        "id": "1305957304927260732",
+        "animated": false
+      },
+      {
+        "name": "PengerCube",
+        "id": "1306187511160111115",
+        "animated": false
+      },
+      {
+        "name": "PengerWingshake",
+        "id": "1306938399910920203",
+        "animated": false
+      },
+      {
+        "name": "PengerWizard",
+        "id": "1309448463024394250",
+        "animated": false
+      },
+      {
+        "name": "Pengucci",
+        "id": "1306016908792955010",
+        "animated": false
+      },
+      {
+        "name": "Pipimiger",
+        "id": "1305461212540047411",
+        "animated": false
+      },
+      {
+        "name": "Popukoger",
+        "id": "1305461223881441310",
+        "animated": false
+      },
+      {
+        "name": "Primeager",
+        "id": "1310265993335017524",
+        "animated": false
+      },
+      {
+        "name": "PrincessPeachger",
+        "id": "1303672483051864176",
+        "animated": false
+      },
+      {
+        "name": "Saluteger",
+        "id": "1305466051596910622",
+        "animated": false
+      },
+      {
+        "name": "SecureContainPenger",
+        "id": "1304565862124093524",
+        "animated": false
+      },
+      {
+        "name": "SilliestGooseger",
+        "id": "1309449393132408833",
+        "animated": false
+      },
+      {
+        "name": "SillyGooseger",
+        "id": "1309447847497961472",
+        "animated": false
+      },
+      {
+        "name": "SillyGooseger2",
+        "id": "1309450067630886963",
+        "animated": false
+      },
+      {
+        "name": "Sitger",
+        "id": "1308000507461242932",
+        "animated": false
+      },
+      {
+        "name": "Swoleger",
+        "id": "1307002194632904724",
+        "animated": false
+      },
+      {
+        "name": "Toadger",
+        "id": "1305831770528153600",
+        "animated": false
+      },
+      {
+        "name": "Ultramarenger",
+        "id": "1310255920802037820",
+        "animated": false
+      },
+      {
+        "name": "USAger",
+        "id": "1304561422558035999",
+        "animated": false
+      },
+      {
+        "name": "Vectorger",
+        "id": "1310597833421750332",
+        "animated": false
+      },
+      {
+        "name": "Waspger",
+        "id": "1310239195159072798",
+        "animated": false
+      },
+      {
+        "name": "Whiteboardger",
+        "id": "1309503289078972446",
+        "animated": false
+      },
+      {
+        "name": "Zyzzger",
+        "id": "1307000428713480273",
+        "animated": false
+      }
+    ]
+  },
+  {
+    "name": "Penger Emoji Server 5",
+    "id": "1312495918318092308",
+    "icon": "https://cdn.discordapp.com/icons/1312495918318092308/fde82920fa4d9a1acaf4522ae2108b04.png?size=128",
+    "emojis": [
+      {
+        "name": "Bartger",
+        "id": "1312871157543731342",
+        "animated": false
+      },
+      {
+        "name": "Bedger",
+        "id": "1416513279190106162",
+        "animated": false
+      },
+      {
+        "name": "BlueCrayonger",
+        "id": "1312809172961722408",
+        "animated": false
+      },
+      {
+        "name": "Brazilger",
+        "id": "1370482501939888148",
+        "animated": false
+      },
+      {
+        "name": "Chatgerino",
+        "id": "1370378986038759554",
+        "animated": false
+      },
+      {
+        "name": "ChromeTRexger",
+        "id": "1315787894232846407",
+        "animated": false
+      },
+      {
+        "name": "Crochetger",
+        "id": "1423003515076477081",
+        "animated": false
+      },
+      {
+        "name": "CryingSaluteger",
+        "id": "1370484264021266543",
+        "animated": false
+      },
+      {
+        "name": "DarwinDaemonger",
+        "id": "1314927476908232745",
+        "animated": false
+      },
+      {
+        "name": "Decapitateger",
+        "id": "1370378385548644442",
+        "animated": false
+      },
+      {
+        "name": "Diffuseger",
+        "id": "1422209084240691221",
+        "animated": false
+      },
+      {
+        "name": "FreeBSDenger",
+        "id": "1314642506239184926",
+        "animated": false
+      },
+      {
+        "name": "Germanger",
+        "id": "1376535603201708132",
+        "animated": false
+      },
+      {
+        "name": "GreenCrayonger",
+        "id": "1312809174832517211",
+        "animated": false
+      },
+      {
+        "name": "Haikuger",
+        "id": "1325529936508883005",
+        "animated": false
+      },
+      {
+        "name": "Javager",
+        "id": "1378048187763265667",
+        "animated": false
+      },
+      {
+        "name": "Kirbyger",
+        "id": "1325529903046721538",
+        "animated": false
+      },
+      {
+        "name": "Krteger",
+        "id": "1312860964202217534",
+        "animated": false
+      },
+      {
+        "name": "Mikuger",
+        "id": "1376546041012162580",
+        "animated": false
+      },
+      {
+        "name": "Moominger2",
+        "id": "1312855626707374170",
+        "animated": false
+      },
+      {
+        "name": "Moominger2NotToday",
+        "id": "1312855625289433128",
+        "animated": false
+      },
+      {
+        "name": "MsPenger",
+        "id": "1370380403105595472",
+        "animated": false
+      },
+      {
+        "name": "MsPengerColor",
+        "id": "1370380934100025374",
+        "animated": false
+      },
+      {
+        "name": "Mugger",
+        "id": "1370377034307604581",
+        "animated": false
+      },
+      {
+        "name": "Nashiorager",
+        "id": "1378057503945785476",
+        "animated": false
+      },
+      {
+        "name": "Nuclearger",
+        "id": "1370376498745442344",
+        "animated": false
+      },
+      {
+        "name": "Pengage",
+        "id": "1373948760849125448",
+        "animated": false
+      },
+      {
+        "name": "penger_hands",
+        "id": "1399670670530580560",
+        "animated": false
+      },
+      {
+        "name": "Pengerberry",
+        "id": "1313070434782019584",
+        "animated": false
+      },
+      {
+        "name": "PengerTwerks",
+        "id": "1424499488810074208",
+        "animated": true
+      },
+      {
+        "name": "PengerWaddle",
+        "id": "1378064500040925226",
+        "animated": true
+      },
+      {
+        "name": "PengerWaddle2",
+        "id": "1378064542940008468",
+        "animated": true
+      },
+      {
+        "name": "Pengette",
+        "id": "1312803712682426378",
+        "animated": false
+      },
+      {
+        "name": "PengetteBow",
+        "id": "1376492651620077658",
+        "animated": false
+      },
+      {
+        "name": "PengFast",
+        "id": "1329188842162618450",
+        "animated": false
+      },
+      {
+        "name": "Pengputer",
+        "id": "1395899347844993054",
+        "animated": false
+      },
+      {
+        "name": "Ppeennggeerr00",
+        "id": "1426663203194273882",
+        "animated": false
+      },
+      {
+        "name": "Ppeennggeerr01",
+        "id": "1426663200329568306",
+        "animated": false
+      },
+      {
+        "name": "Ppeennggeerr10",
+        "id": "1426663201722073118",
+        "animated": false
+      },
+      {
+        "name": "Ppeennggeerr11",
+        "id": "1426663198861430804",
+        "animated": false
+      },
+      {
+        "name": "RedCrayonger",
+        "id": "1312809176237477908",
+        "animated": false
+      },
+      {
+        "name": "RedTsodinger",
+        "id": "1312496733921607750",
+        "animated": false
+      },
+      {
+        "name": "Roger",
+        "id": "1376537994139537491",
+        "animated": false
+      },
+      {
+        "name": "sadger",
+        "id": "1400140722975412284",
+        "animated": false
+      },
+      {
+        "name": "Sleepenger",
+        "id": "1325529913402589317",
+        "animated": false
+      },
+      {
+        "name": "Sonicger",
+        "id": "1370378174688395306",
+        "animated": false
+      },
+      {
+        "name": "Soyger",
+        "id": "1376535643030818878",
+        "animated": false
+      },
+      {
+        "name": "Tsodinger",
+        "id": "1312497083256934440",
+        "animated": false
+      },
+      {
+        "name": "UNger",
+        "id": "1370482793112666173",
+        "animated": false
+      },
+      {
+        "name": "Unger",
+        "id": "1431990043731431424",
+        "animated": false
+      },
+      {
+        "name": "Vyshyvankager",
+        "id": "1379004951514058823",
+        "animated": false
+      },
+      {
+        "name": "Wakeger",
+        "id": "1417980078083670078",
+        "animated": false
+      },
+      {
+        "name": "YellowCrayonger",
+        "id": "1312809177839833189",
+        "animated": false
+      }
+    ]
+  },
+  {
+    "name": "Penger Emoji Server 6",
+    "id": "1431992269850017835",
+    "icon": "https://cdn.discordapp.com/icons/1431992269850017835/9365b10de9b0c3dcee532df51b1851f9.png?size=128",
+    "emojis": [
+      {
+        "name": "Academicger",
+        "id": "1437110600672215240",
+        "animated": false
+      },
+      {
+        "name": "Blackat",
+        "id": "1436819073232011407",
+        "animated": false
+      },
+      {
+        "name": "Carrotenger",
+        "id": "1481394457336221907",
+        "animated": false
+      },
+      {
+        "name": "ClassicMacger",
+        "id": "1462601096043430059",
+        "animated": false
+      },
+      {
+        "name": "ColorfulScarfger",
+        "id": "1510958849652166696",
+        "animated": false
+      },
+      {
+        "name": "Ferrisger",
+        "id": "1503362529584218182",
+        "animated": false
+      },
+      {
+        "name": "GreenMohawkger",
+        "id": "1553117034915700776",
+        "animated": false
+      },
+      {
+        "name": "Necoarcger",
+        "id": "1435974331502039112",
+        "animated": false
+      },
+      {
+        "name": "Nekostartleger",
+        "id": "1436269744993996962",
+        "animated": false
+      },
+      {
+        "name": "Pengis",
+        "id": "1503362557421948968",
+        "animated": false
+      },
+      {
+        "name": "Penke",
+        "id": "1462599383429288007",
+        "animated": false
+      },
+      {
+        "name": "Punger",
+        "id": "1485606637199818842",
+        "animated": false
+      },
+      {
+        "name": "Trilbyger",
+        "id": "1436767074956611757",
+        "animated": false
+      },
+      {
+        "name": "Whitecat",
+        "id": "1436820381477503088",
+        "animated": false
+      }
+    ]
+  },
+  {
+    "name": "Penger Friends Emoji Server",
+    "id": "1300398429628796928",
+    "icon": "https://cdn.discordapp.com/icons/1300398429628796928/2985dfdf55a1eb71acc71233fb74e123.png?size=128",
+    "emojis": [
+      {
+        "name": "ArabianPengerRide",
+        "id": "1300564717747568771",
+        "animated": true
+      },
+      {
+        "name": "Camelger",
+        "id": "1300403378307731606",
+        "animated": false
+      },
+      {
+        "name": "Camellow",
+        "id": "1300398493265039381",
+        "animated": false
+      },
+      {
+        "name": "Chromesaur",
+        "id": "1313198332977352714",
+        "animated": false
+      },
+      {
+        "name": "Crabb",
+        "id": "1304878260630454282",
+        "animated": true
+      },
+      {
+        "name": "Fesh",
+        "id": "1300470438971052096",
+        "animated": false
+      },
+      {
+        "name": "Feshger",
+        "id": "1300470469878616084",
+        "animated": false
+      },
+      {
+        "name": "Fockser",
+        "id": "1310238424514695298",
+        "animated": false
+      },
+      {
+        "name": "Jimger",
+        "id": "1377232003174367272",
+        "animated": false
+      },
+      {
+        "name": "PengerRidingCamellow",
+        "id": "1300549055918637076",
+        "animated": false
+      },
+      {
+        "name": "Squibby",
+        "id": "1377231586235519027",
+        "animated": false
+      },
+      {
+        "name": "UntitledGooseger",
+        "id": "1312803663584165919",
+        "animated": false
+      },
+      {
+        "name": "UntitledGoosegerKnife",
+        "id": "1312803661746802809",
+        "animated": false
+      },
+      {
+        "name": "Wiewiorka",
+        "id": "1305316917929709608",
+        "animated": false
+      }
+    ]
+  },
+  {
+    "name": "Scrapie's Pepegas",
+    "id": "446223766587047946",
+    "icon": "https://cdn.discordapp.com/icons/446223766587047946/79650993cee61e3b18d1133f46e1a653.png?size=128",
+    "emojis": [
+      {
+        "name": "4Heed",
+        "id": "819145267336052766",
+        "animated": false
+      },
+      {
+        "name": "4Shrug",
+        "id": "819149730842935316",
+        "animated": false
+      },
+      {
+        "name": "4WeirdBusiness",
+        "id": "820632918287187988",
+        "animated": false
+      },
+      {
+        "name": "4WeirdW",
+        "id": "820632919113465856",
+        "animated": false
+      },
+      {
+        "name": "5Head",
+        "id": "853389765385388032",
+        "animated": false
+      },
+      {
+        "name": "akkoShrug",
+        "id": "854277357199818772",
+        "animated": false
+      },
+      {
+        "name": "ALARM",
+        "id": "1267555833919832248",
+        "animated": true
+      },
+      {
+        "name": "Alman",
+        "id": "1314154032222306375",
+        "animated": true
+      },
+      {
+        "name": "ALOO",
+        "id": "1204155970528354444",
+        "animated": false
+      },
+      {
+        "name": "AREYOUSERIOUS",
+        "id": "1324441223997558874",
+        "animated": true
+      },
+      {
+        "name": "AUGHHHH",
+        "id": "1028229307744657469",
+        "animated": true
+      },
+      {
+        "name": "AwOo",
+        "id": "854277358608449547",
+        "animated": false
+      },
+      {
+        "name": "AYAYA",
+        "id": "927364304540413982",
+        "animated": false
+      },
+      {
+        "name": "AYAYAFlushed",
+        "id": "834013107969982465",
+        "animated": false
+      },
+      {
+        "name": "AYAYAjam",
+        "id": "1212059240730992742",
+        "animated": true
+      },
+      {
+        "name": "AYAYAWeird",
+        "id": "819143494136233985",
+        "animated": false
+      },
+      {
+        "name": "badchatter",
+        "id": "1272854602315862017",
+        "animated": true
+      },
+      {
+        "name": "Bedge",
+        "id": "870071055883063339",
+        "animated": false
+      },
+      {
+        "name": "BedgeClap",
+        "id": "958479081387745320",
+        "animated": true
+      },
+      {
+        "name": "BedgeJam",
+        "id": "958477589603811459",
+        "animated": true
+      },
+      {
+        "name": "BedgeJamShake",
+        "id": "1273039054891651143",
+        "animated": true
+      },
+      {
+        "name": "BedgeTogether",
+        "id": "966649643024932894",
+        "animated": false
+      },
+      {
+        "name": "BETTZEIT",
+        "id": "958479080423034990",
+        "animated": false
+      },
+      {
+        "name": "BigKok",
+        "id": "1245814478394757163",
+        "animated": true
+      },
+      {
+        "name": "Binoculous",
+        "id": "1195011448997421137",
+        "animated": false
+      },
+      {
+        "name": "bla",
+        "id": "1190619283852636170",
+        "animated": false
+      },
+      {
+        "name": "BLELELE",
+        "id": "1115220810072850462",
+        "animated": true
+      },
+      {
+        "name": "blobbanhammer",
+        "id": "854277272881201163",
+        "animated": false
+      },
+      {
+        "name": "blobsus",
+        "id": "854277272071700511",
+        "animated": false
+      },
+      {
+        "name": "blush_eoto",
+        "id": "854277357556334602",
+        "animated": false
+      },
+      {
+        "name": "BOBER",
+        "id": "1301290383896088597",
+        "animated": true
+      },
+      {
+        "name": "BOOBA",
+        "id": "819150215797276672",
+        "animated": true
+      },
+      {
+        "name": "BOP",
+        "id": "1194970582589124628",
+        "animated": false
+      },
+      {
+        "name": "Brickge",
+        "id": "1212060267005870154",
+        "animated": false
+      },
+      {
+        "name": "broICANT",
+        "id": "1554622181030240286",
+        "animated": false
+      },
+      {
+        "name": "BRUHFAINT",
+        "id": "1285259575041458338",
+        "animated": true
+      },
+      {
+        "name": "Bruvge",
+        "id": "1474683273929297971",
+        "animated": false
+      },
+      {
+        "name": "bye",
+        "id": "1212059516267659294",
+        "animated": true
+      },
+      {
+        "name": "CannonEvent",
+        "id": "1122456918477246494",
+        "animated": false
+      },
+      {
+        "name": "catArrive",
+        "id": "1282670424211329120",
+        "animated": true
+      },
+      {
+        "name": "Catchers",
+        "id": "1230199504914087947",
+        "animated": true
+      },
+      {
+        "name": "catFlip",
+        "id": "1272854186157150306",
+        "animated": true
+      },
+      {
+        "name": "catLeave",
+        "id": "1282670712296837281",
+        "animated": true
+      },
+      {
+        "name": "catLurk",
+        "id": "1285260321602146384",
+        "animated": true
+      },
+      {
+        "name": "catOFF",
+        "id": "1223214432184959016",
+        "animated": true
+      },
+      {
+        "name": "catsittingverycomfortablearo1",
+        "id": "1285258707952996454",
+        "animated": true
+      },
+      {
+        "name": "catsittingverycomfortablearo2",
+        "id": "1285258709395832842",
+        "animated": true
+      },
+      {
+        "name": "catsittingverycomfortablearo3",
+        "id": "1285258710549266493",
+        "animated": true
+      },
+      {
+        "name": "catWait",
+        "id": "1285259277224771716",
+        "animated": true
+      },
+      {
+        "name": "CAUGHT",
+        "id": "1226596585006305350",
+        "animated": false
+      },
+      {
+        "name": "ChatGPTing",
+        "id": "1289175967629054035",
+        "animated": true
+      },
+      {
+        "name": "Chatten",
+        "id": "1272856143219265598",
+        "animated": true
+      },
+      {
+        "name": "Chatting",
+        "id": "965642431427117096",
+        "animated": true
+      },
+      {
+        "name": "Chatting",
+        "id": "1024953939583586326",
+        "animated": false
+      },
+      {
+        "name": "ChattingChatting",
+        "id": "1304802161548464168",
+        "animated": true
+      },
+      {
+        "name": "ChipiChapa",
+        "id": "1272855114352168961",
+        "animated": true
+      },
+      {
+        "name": "Clavardage",
+        "id": "1458185757184229478",
+        "animated": true
+      },
+      {
+        "name": "Cleaning",
+        "id": "1284850490848444497",
+        "animated": true
+      },
+      {
+        "name": "Clueless",
+        "id": "964246543970480270",
+        "animated": false
+      },
+      {
+        "name": "cock",
+        "id": "854277579284283392",
+        "animated": false
+      },
+      {
+        "name": "cockBedge",
+        "id": "1134597292922511470",
+        "animated": false
+      },
+      {
+        "name": "COOKED",
+        "id": "1270089234396741724",
+        "animated": false
+      },
+      {
+        "name": "Cooking",
+        "id": "1193113424822009866",
+        "animated": true
+      },
+      {
+        "name": "COPIUM",
+        "id": "894854242270085180",
+        "animated": false
+      },
+      {
+        "name": "COPIUMOVERDOSE",
+        "id": "1194970090018455582",
+        "animated": true
+      },
+      {
+        "name": "damn",
+        "id": "1344645712935391313",
+        "animated": false
+      },
+      {
+        "name": "Deadge",
+        "id": "1197815089852579861",
+        "animated": false
+      },
+      {
+        "name": "deal1",
+        "id": "1235054360883367956",
+        "animated": true
+      },
+      {
+        "name": "deal2",
+        "id": "1235054362334593156",
+        "animated": true
+      },
+      {
+        "name": "Desertpairge",
+        "id": "1242124473797185668",
+        "animated": false
+      },
+      {
+        "name": "Despairge",
+        "id": "1129034606679707668",
+        "animated": false
+      },
+      {
+        "name": "DIDSOMEONESAYBAN",
+        "id": "1285297530195808308",
+        "animated": true
+      },
+      {
+        "name": "DIDSOMEONESAYCOCK",
+        "id": "819146160375463966",
+        "animated": false
+      },
+      {
+        "name": "DIDSOMEONESAYDINKDONK",
+        "id": "852661357874905129",
+        "animated": true
+      },
+      {
+        "name": "DIDSOMEONESAYSC",
+        "id": "1043903071664746577",
+        "animated": true
+      },
+      {
+        "name": "dinkDonk",
+        "id": "1072525224031043585",
+        "animated": true
+      },
+      {
+        "name": "dinoDance",
+        "id": "1212059714326765578",
+        "animated": true
+      },
+      {
+        "name": "EHEHE",
+        "id": "819145268447936543",
+        "animated": false
+      },
+      {
+        "name": "Exportingcocaine",
+        "id": "1519047985416376501",
+        "animated": true
+      },
+      {
+        "name": "EZ",
+        "id": "1318587989072547951",
+        "animated": false
+      },
+      {
+        "name": "EZge",
+        "id": "853389403514601512",
+        "animated": false
+      },
+      {
+        "name": "Fapge",
+        "id": "958479084126617680",
+        "animated": true
+      },
+      {
+        "name": "FBtouchdown",
+        "id": "917684890143703051",
+        "animated": false
+      },
+      {
+        "name": "FeelsBirthdayMan",
+        "id": "926976901732515840",
+        "animated": false
+      },
+      {
+        "name": "FeelsDaelMan",
+        "id": "1107625138402373682",
+        "animated": false
+      },
+      {
+        "name": "FeelsDankMan",
+        "id": "819877950274797589",
+        "animated": false
+      },
+      {
+        "name": "FeelsGoodMan",
+        "id": "819149730872688654",
+        "animated": false
+      },
+      {
+        "name": "FeelsStrongMan",
+        "id": "819146164094894111",
+        "animated": false
+      },
+      {
+        "name": "FeelsWowMan",
+        "id": "819146136244715541",
+        "animated": false
+      },
+      {
+        "name": "fingerguns",
+        "id": "1235312331219534035",
+        "animated": false
+      },
+      {
+        "name": "Flirt",
+        "id": "1248008358108332212",
+        "animated": false
+      },
+      {
+        "name": "Foodge",
+        "id": "972079583723667496",
+        "animated": false
+      },
+      {
+        "name": "forsenCD",
+        "id": "853390568263254036",
+        "animated": false
+      },
+      {
+        "name": "fouge",
+        "id": "1215306353371914272",
+        "animated": false
+      },
+      {
+        "name": "frfr",
+        "id": "1285168718586056716",
+        "animated": false
+      },
+      {
+        "name": "FURRYSDETECTED1",
+        "id": "1250836704999243826",
+        "animated": true
+      },
+      {
+        "name": "FURRYSDETECTED2",
+        "id": "1250836707687792711",
+        "animated": true
+      },
+      {
+        "name": "gachiGASM",
+        "id": "853389925599936552",
+        "animated": false
+      },
+      {
+        "name": "gachiW",
+        "id": "927362291123515444",
+        "animated": true
+      },
+      {
+        "name": "GASP",
+        "id": "970648051947548672",
+        "animated": false
+      },
+      {
+        "name": "GIGACAUGHT",
+        "id": "1272854704128524340",
+        "animated": false
+      },
+      {
+        "name": "Gigachad",
+        "id": "946468179075551263",
+        "animated": false
+      },
+      {
+        "name": "gigl",
+        "id": "1285259780142665809",
+        "animated": true
+      },
+      {
+        "name": "GlorpSniper",
+        "id": "1322209708798644376",
+        "animated": false
+      },
+      {
+        "name": "Golfge",
+        "id": "1242226505829056632",
+        "animated": false
+      },
+      {
+        "name": "GOTOBEDGE1",
+        "id": "958479081517776916",
+        "animated": false
+      },
+      {
+        "name": "GOTOBEDGE2",
+        "id": "1131533570880577546",
+        "animated": false
+      },
+      {
+        "name": "Gregories1",
+        "id": "1240786918040535043",
+        "animated": false
+      },
+      {
+        "name": "Gregories2",
+        "id": "1240786919546159105",
+        "animated": false
+      },
+      {
+        "name": "Gregories3",
+        "id": "1240786921622339675",
+        "animated": false
+      },
+      {
+        "name": "Gregory",
+        "id": "1240786570987049060",
+        "animated": false
+      },
+      {
+        "name": "groupBedge1",
+        "id": "1004106225039974431",
+        "animated": false
+      },
+      {
+        "name": "groupBedge2",
+        "id": "1004106223609716906",
+        "animated": false
+      },
+      {
+        "name": "HandsUp",
+        "id": "853389925989875752",
+        "animated": false
+      },
+      {
+        "name": "Headbang",
+        "id": "1285259212078714911",
+        "animated": true
+      },
+      {
+        "name": "headtothewall",
+        "id": "1134522393004613802",
+        "animated": true
+      },
+      {
+        "name": "HECOOKING",
+        "id": "1285260246880616461",
+        "animated": true
+      },
+      {
+        "name": "Hehe",
+        "id": "854277357179633664",
+        "animated": false
+      },
+      {
+        "name": "Heyge",
+        "id": "1220378524725153895",
+        "animated": false
+      },
+      {
+        "name": "hi",
+        "id": "1212059609972342914",
+        "animated": true
+      },
+      {
+        "name": "Hmm",
+        "id": "819146160832905236",
+        "animated": false
+      },
+      {
+        "name": "Hmmge",
+        "id": "988008215822336070",
+        "animated": false
+      },
+      {
+        "name": "hmmMeeting1",
+        "id": "1231567003253473322",
+        "animated": true
+      },
+      {
+        "name": "hmmMeeting2",
+        "id": "1231567005308424223",
+        "animated": true
+      },
+      {
+        "name": "HUH",
+        "id": "978745981053067275",
+        "animated": false
+      },
+      {
+        "name": "HUHFarm",
+        "id": "1240957500308590644",
+        "animated": false
+      },
+      {
+        "name": "hypeE",
+        "id": "819177512210661406",
+        "animated": true
+      },
+      {
+        "name": "HYPERS",
+        "id": "819144386343338055",
+        "animated": false
+      },
+      {
+        "name": "icant",
+        "id": "934603266413699072",
+        "animated": true
+      },
+      {
+        "name": "Jebaited",
+        "id": "819892591104360458",
+        "animated": false
+      },
+      {
+        "name": "jeepers",
+        "id": "1146896325691052173",
+        "animated": true
+      },
+      {
+        "name": "Joel",
+        "id": "1415049250534068254",
+        "animated": true
+      },
+      {
+        "name": "KannaWhat",
+        "id": "854277358012858419",
+        "animated": false
+      },
+      {
+        "name": "Kapp",
+        "id": "819146135742578698",
+        "animated": false
+      },
+      {
+        "name": "Kappa",
+        "id": "973693382163595314",
+        "animated": false
+      },
+      {
+        "name": "KappaKid",
+        "id": "917510555529519124",
+        "animated": false
+      },
+      {
+        "name": "Keep_SFW",
+        "id": "1303833117819408405",
+        "animated": false
+      },
+      {
+        "name": "keepbeingmean",
+        "id": "1239851776975437894",
+        "animated": true
+      },
+      {
+        "name": "KEKbald",
+        "id": "1259878333714530374",
+        "animated": false
+      },
+      {
+        "name": "KEKL",
+        "id": "853389406051631104",
+        "animated": false
+      },
+      {
+        "name": "KEKLaugh",
+        "id": "839202199787798580",
+        "animated": true
+      },
+      {
+        "name": "KEKLEO",
+        "id": "1285260678172774401",
+        "animated": false
+      },
+      {
+        "name": "KEKW",
+        "id": "819143970935668754",
+        "animated": false
+      },
+      {
+        "name": "KEKWaddle",
+        "id": "1221542895119765514",
+        "animated": true
+      },
+      {
+        "name": "KEKWait",
+        "id": "940712027335315486",
+        "animated": false
+      },
+      {
+        "name": "KEKWaitSit",
+        "id": "970255328413356052",
+        "animated": false
+      },
+      {
+        "name": "KEKYou",
+        "id": "819147062444425237",
+        "animated": false
+      },
+      {
+        "name": "Kissahomie",
+        "id": "853389401391759401",
+        "animated": false
+      },
+      {
+        "name": "KKomrade",
+        "id": "819144386742190102",
+        "animated": false
+      },
+      {
+        "name": "KKonaW",
+        "id": "819147062334980106",
+        "animated": false
+      },
+      {
+        "name": "LETHIMKOK",
+        "id": "1250835325186474157",
+        "animated": true
+      },
+      {
+        "name": "LewdMegumin",
+        "id": "854277359011758091",
+        "animated": false
+      },
+      {
+        "name": "Life",
+        "id": "1024960615564980254",
+        "animated": false
+      },
+      {
+        "name": "LIZARD",
+        "id": "1402645952971669534",
+        "animated": true
+      },
+      {
+        "name": "LO",
+        "id": "1503868778084040775",
+        "animated": false
+      },
+      {
+        "name": "lol",
+        "id": "1272644503093907466",
+        "animated": true
+      },
+      {
+        "name": "LULW",
+        "id": "853389404001009704",
+        "animated": false
+      },
+      {
+        "name": "MAAAN",
+        "id": "948315678392352808",
+        "animated": false
+      },
+      {
+        "name": "Madge",
+        "id": "853389403312619571",
+        "animated": false
+      },
+      {
+        "name": "MaoMaoExcited",
+        "id": "1212534589403431034",
+        "animated": true
+      },
+      {
+        "name": "Mardge",
+        "id": "968209170262290462",
+        "animated": false
+      },
+      {
+        "name": "maxGASM",
+        "id": "853389403937439784",
+        "animated": false
+      },
+      {
+        "name": "ME",
+        "id": "1134485492306550814",
+        "animated": false
+      },
+      {
+        "name": "MedgeClock",
+        "id": "978293295069397072",
+        "animated": true
+      },
+      {
+        "name": "MEEP",
+        "id": "1371894062168145982",
+        "animated": true
+      },
+      {
+        "name": "MEEPMEEP",
+        "id": "1372267162080772379",
+        "animated": true
+      },
+      {
+        "name": "MENNO",
+        "id": "948304121683914773",
+        "animated": false
+      },
+      {
+        "name": "mhm",
+        "id": "1193114260205731922",
+        "animated": true
+      },
+      {
+        "name": "MLADYge",
+        "id": "1280784551404240977",
+        "animated": true
+      },
+      {
+        "name": "MLEM",
+        "id": "1527034355854348420",
+        "animated": true
+      },
+      {
+        "name": "ModAbuse",
+        "id": "1275196823493148693",
+        "animated": true
+      },
+      {
+        "name": "Modge",
+        "id": "927163895641145375",
+        "animated": true
+      },
+      {
+        "name": "modZZZ",
+        "id": "1248021320336412763",
+        "animated": false
+      },
+      {
+        "name": "MONKA",
+        "id": "1272648277996601406",
+        "animated": false
+      },
+      {
+        "name": "monkaChrist",
+        "id": "972172842080829480",
+        "animated": false
+      },
+      {
+        "name": "monkaClock",
+        "id": "957629366840463490",
+        "animated": true
+      },
+      {
+        "name": "monkaLaugh",
+        "id": "873494180482150431",
+        "animated": false
+      },
+      {
+        "name": "monkaMEGA",
+        "id": "853390583220928542",
+        "animated": false
+      },
+      {
+        "name": "monkaRun",
+        "id": "1278655543418028114",
+        "animated": true
+      },
+      {
+        "name": "monkaS",
+        "id": "853389655445995551",
+        "animated": false
+      },
+      {
+        "name": "monkaStare",
+        "id": "819147057708400651",
+        "animated": false
+      },
+      {
+        "name": "monkaStop",
+        "id": "853389403769274369",
+        "animated": false
+      },
+      {
+        "name": "monkaTOS",
+        "id": "819145234570018828",
+        "animated": false
+      },
+      {
+        "name": "monkaW",
+        "id": "819143970151071764",
+        "animated": false
+      },
+      {
+        "name": "MONKE",
+        "id": "855820197998886932",
+        "animated": true
+      },
+      {
+        "name": "Mowge",
+        "id": "1470187363681435750",
+        "animated": false
+      },
+      {
+        "name": "MYEYES",
+        "id": "1285259658566697074",
+        "animated": true
+      },
+      {
+        "name": "Nice",
+        "id": "1285260447670468670",
+        "animated": true
+      },
+      {
+        "name": "NO",
+        "id": "1227366251517579325",
+        "animated": true
+      },
+      {
+        "name": "NODDERS",
+        "id": "1134523249452130304",
+        "animated": true
+      },
+      {
+        "name": "NODEAL1",
+        "id": "1235055004201779340",
+        "animated": false
+      },
+      {
+        "name": "NODEAL2",
+        "id": "1235055005573058630",
+        "animated": false
+      },
+      {
+        "name": "NOHORNY",
+        "id": "1285260005016076318",
+        "animated": true
+      },
+      {
+        "name": "NOOO",
+        "id": "855820463627829259",
+        "animated": false
+      },
+      {
+        "name": "NootNoot",
+        "id": "1259889157543821484",
+        "animated": true
+      },
+      {
+        "name": "NOP",
+        "id": "853389401979879455",
+        "animated": false
+      },
+      {
+        "name": "nope",
+        "id": "934604759497846924",
+        "animated": false
+      },
+      {
+        "name": "NOPERS",
+        "id": "927362039603658822",
+        "animated": true
+      },
+      {
+        "name": "NotLikeThis",
+        "id": "1234581077604175882",
+        "animated": false
+      },
+      {
+        "name": "NPCing",
+        "id": "1312001432853151785",
+        "animated": true
+      },
+      {
+        "name": "nuhuh",
+        "id": "1528241241387434014",
+        "animated": true
+      },
+      {
+        "name": "o7",
+        "id": "1195011028090630194",
+        "animated": false
+      },
+      {
+        "name": "oh",
+        "id": "1227357661918662767",
+        "animated": false
+      },
+      {
+        "name": "ohCry",
+        "id": "1227357956173987840",
+        "animated": false
+      },
+      {
+        "name": "ohmygoddaddy",
+        "id": "855820463322562590",
+        "animated": false
+      },
+      {
+        "name": "OhNo",
+        "id": "1272856821618708491",
+        "animated": true
+      },
+      {
+        "name": "OIIAIOIIIAI",
+        "id": "1335360920549068862",
+        "animated": true
+      },
+      {
+        "name": "ok",
+        "id": "1227359147046080623",
+        "animated": false
+      },
+      {
+        "name": "Okayge",
+        "id": "819145267432390656",
+        "animated": false
+      },
+      {
+        "name": "OkaygeBusiness",
+        "id": "912739929832951808",
+        "animated": false
+      },
+      {
+        "name": "Oldge",
+        "id": "917510556104134716",
+        "animated": false
+      },
+      {
+        "name": "OMEGALUL",
+        "id": "819143971397304360",
+        "animated": false
+      },
+      {
+        "name": "opletten",
+        "id": "1287728177892036620",
+        "animated": true
+      },
+      {
+        "name": "OUI",
+        "id": "1013869458965667910",
+        "animated": false
+      },
+      {
+        "name": "owo",
+        "id": "1149372682043916409",
+        "animated": false
+      },
+      {
+        "name": "owocute",
+        "id": "1272854874798690406",
+        "animated": true
+      },
+      {
+        "name": "owosad",
+        "id": "1193113782336110603",
+        "animated": false
+      },
+      {
+        "name": "owoUwu",
+        "id": "1214950082324201533",
+        "animated": true
+      },
+      {
+        "name": "PagBounce",
+        "id": "1285259329473089660",
+        "animated": true
+      },
+      {
+        "name": "PagMan",
+        "id": "819143970663694357",
+        "animated": false
+      },
+      {
+        "name": "panicc",
+        "id": "1285260059860795404",
+        "animated": true
+      },
+      {
+        "name": "PassTheBraincell",
+        "id": "1240786199925358774",
+        "animated": true
+      },
+      {
+        "name": "pauseBusiness",
+        "id": "1182654543192928317",
+        "animated": false
+      },
+      {
+        "name": "PauseChamp",
+        "id": "819143970122104892",
+        "animated": false
+      },
+      {
+        "name": "PauseChampies",
+        "id": "1229182618210275450",
+        "animated": true
+      },
+      {
+        "name": "PauseShake",
+        "id": "965911956240339014",
+        "animated": true
+      },
+      {
+        "name": "peepo18",
+        "id": "1135961354319187978",
+        "animated": false
+      },
+      {
+        "name": "peepoBlanket",
+        "id": "819877951155077121",
+        "animated": false
+      },
+      {
+        "name": "peepoCoffee",
+        "id": "820243081772138496",
+        "animated": false
+      },
+      {
+        "name": "peepoCute",
+        "id": "853389403794571294",
+        "animated": false
+      },
+      {
+        "name": "peepoFat",
+        "id": "970648051767201802",
+        "animated": false
+      },
+      {
+        "name": "peepoFine",
+        "id": "1230872062864789534",
+        "animated": true
+      },
+      {
+        "name": "peepoFinger",
+        "id": "833666088990539806",
+        "animated": false
+      },
+      {
+        "name": "peepoFistbump",
+        "id": "1285258054992134174",
+        "animated": true
+      },
+      {
+        "name": "peepoflex",
+        "id": "855820466127765534",
+        "animated": true
+      },
+      {
+        "name": "peepoHandsUp",
+        "id": "1129107291690504212",
+        "animated": false
+      },
+      {
+        "name": "peepoHappy",
+        "id": "819593935609266176",
+        "animated": false
+      },
+      {
+        "name": "peepoHiddenGiggles",
+        "id": "1285259916818382900",
+        "animated": true
+      },
+      {
+        "name": "peepoHug",
+        "id": "819146136241700885",
+        "animated": false
+      },
+      {
+        "name": "peepoKid",
+        "id": "961269115526467584",
+        "animated": true
+      },
+      {
+        "name": "peepoKiss",
+        "id": "819177513703964672",
+        "animated": false
+      },
+      {
+        "name": "peepoKnife",
+        "id": "820260111083765760",
+        "animated": false
+      },
+      {
+        "name": "peepoLeaveFinger",
+        "id": "1285252313870503948",
+        "animated": true
+      },
+      {
+        "name": "peepoPANTIES",
+        "id": "854275903076171796",
+        "animated": false
+      },
+      {
+        "name": "PeepoPing",
+        "id": "854275902748622898",
+        "animated": false
+      },
+      {
+        "name": "peepoPoo",
+        "id": "819145266140807168",
+        "animated": false
+      },
+      {
+        "name": "peepoRage",
+        "id": "819148983325687808",
+        "animated": false
+      },
+      {
+        "name": "peeporeallyHappy",
+        "id": "908315782075809824",
+        "animated": true
+      },
+      {
+        "name": "peepoReset",
+        "id": "930435620331991090",
+        "animated": false
+      },
+      {
+        "name": "peepoSad",
+        "id": "823142553233784862",
+        "animated": false
+      },
+      {
+        "name": "PeepoSalute",
+        "id": "819149393277091881",
+        "animated": false
+      },
+      {
+        "name": "peepoShake",
+        "id": "970253538741612544",
+        "animated": true
+      },
+      {
+        "name": "peepoShortOnAGoose",
+        "id": "820243365319671808",
+        "animated": true
+      },
+      {
+        "name": "peepoStormi",
+        "id": "1533262939409219716",
+        "animated": true
+      },
+      {
+        "name": "peepoTub",
+        "id": "1011906874892898365",
+        "animated": true
+      },
+      {
+        "name": "peepoVanish",
+        "id": "1134524015743074446",
+        "animated": true
+      },
+      {
+        "name": "pepeFastJam",
+        "id": "1059762008192454686",
+        "animated": true
+      },
+      {
+        "name": "PepeFlushed",
+        "id": "819177513292529694",
+        "animated": false
+      },
+      {
+        "name": "Pepega",
+        "id": "819143573232025610",
+        "animated": false
+      },
+      {
+        "name": "PepegaBlind",
+        "id": "1349139004657897543",
+        "animated": false
+      },
+      {
+        "name": "PepegaCard",
+        "id": "971453559944142940",
+        "animated": true
+      },
+      {
+        "name": "PepegaPhone",
+        "id": "927364682128433172",
+        "animated": false
+      },
+      {
+        "name": "PepeHands",
+        "id": "819877951003951145",
+        "animated": false
+      },
+      {
+        "name": "PepeLate",
+        "id": "819147308675235850",
+        "animated": false
+      },
+      {
+        "name": "PepeLaugh",
+        "id": "819145236512636938",
+        "animated": false
+      },
+      {
+        "name": "PepeMoney",
+        "id": "820244465745920000",
+        "animated": true
+      },
+      {
+        "name": "Pepepains",
+        "id": "912739929598066738",
+        "animated": false
+      },
+      {
+        "name": "pepePoint",
+        "id": "918233224856105011",
+        "animated": false
+      },
+      {
+        "name": "pepePointUp",
+        "id": "1295388952726868029",
+        "animated": false
+      },
+      {
+        "name": "PepeYikes",
+        "id": "854275902477565962",
+        "animated": false
+      },
+      {
+        "name": "PepoG",
+        "id": "819145267886555176",
+        "animated": false
+      },
+      {
+        "name": "PepoThink",
+        "id": "819877950954274836",
+        "animated": false
+      },
+      {
+        "name": "PETTHEMODS",
+        "id": "819150403198648381",
+        "animated": true
+      },
+      {
+        "name": "PetTheMods",
+        "id": "1285257790121840662",
+        "animated": true
+      },
+      {
+        "name": "PETTHEPEEPO",
+        "id": "819150631147012102",
+        "animated": true
+      },
+      {
+        "name": "PETTHESCRAPIE",
+        "id": "858825082256490556",
+        "animated": true
+      },
+      {
+        "name": "PETTHEYEP",
+        "id": "853389404285698058",
+        "animated": true
+      },
+      {
+        "name": "PINGWIN",
+        "id": "1363982387364495382",
+        "animated": true
+      },
+      {
+        "name": "pleadingsheesh",
+        "id": "855820627541491722",
+        "animated": false
+      },
+      {
+        "name": "Pog",
+        "id": "819877951054282762",
+        "animated": false
+      },
+      {
+        "name": "POGGERS",
+        "id": "819877223862501386",
+        "animated": false
+      },
+      {
+        "name": "POGGIES",
+        "id": "819149929574039614",
+        "animated": false
+      },
+      {
+        "name": "PogOFF",
+        "id": "927364808016281641",
+        "animated": false
+      },
+      {
+        "name": "POLICE",
+        "id": "1239852057868107849",
+        "animated": false
+      },
+      {
+        "name": "POOGERS",
+        "id": "819877223291945010",
+        "animated": false
+      },
+      {
+        "name": "Prayge",
+        "id": "820260176166518845",
+        "animated": false
+      },
+      {
+        "name": "Praying",
+        "id": "1272854018195984397",
+        "animated": true
+      },
+      {
+        "name": "Proudge",
+        "id": "853389403958280232",
+        "animated": false
+      },
+      {
+        "name": "PTSD",
+        "id": "1238106313607876720",
+        "animated": true
+      },
+      {
+        "name": "QUACK",
+        "id": "1287171394592837756",
+        "animated": true
+      },
+      {
+        "name": "RallyMad",
+        "id": "1212058906935955486",
+        "animated": false
+      },
+      {
+        "name": "Really",
+        "id": "1524311531339251792",
+        "animated": false
+      },
+      {
+        "name": "Reallychef",
+        "id": "1524311481225711636",
+        "animated": false
+      },
+      {
+        "name": "ReallyInnocent",
+        "id": "1506234102775545947",
+        "animated": false
+      },
+      {
+        "name": "ReallyMad",
+        "id": "1055175800850239578",
+        "animated": false
+      },
+      {
+        "name": "rimuru_lewd_hearteyes",
+        "id": "854277359719809024",
+        "animated": false
+      },
+      {
+        "name": "Sadge",
+        "id": "819146164288356352",
+        "animated": false
+      },
+      {
+        "name": "SadgeBusiness",
+        "id": "820632917331410954",
+        "animated": false
+      },
+      {
+        "name": "Sadwokege",
+        "id": "958479976766787634",
+        "animated": false
+      },
+      {
+        "name": "SagiriShy",
+        "id": "854277359892168714",
+        "animated": false
+      },
+      {
+        "name": "SCHIZO",
+        "id": "1193114588758155374",
+        "animated": true
+      },
+      {
+        "name": "scrapi1",
+        "id": "900372905693700107",
+        "animated": false
+      },
+      {
+        "name": "scrapi2",
+        "id": "900372906498990080",
+        "animated": false
+      },
+      {
+        "name": "scrapi3",
+        "id": "900372906939387984",
+        "animated": false
+      },
+      {
+        "name": "scrapi4",
+        "id": "900372907379814420",
+        "animated": false
+      },
+      {
+        "name": "scrapi5head",
+        "id": "900372899851042836",
+        "animated": false
+      },
+      {
+        "name": "scrapiAYAYA",
+        "id": "800696272880926751",
+        "animated": false
+      },
+      {
+        "name": "scrapiBan",
+        "id": "900372898978598933",
+        "animated": false
+      },
+      {
+        "name": "scrapiCard",
+        "id": "900372895505739786",
+        "animated": false
+      },
+      {
+        "name": "scrapiDance",
+        "id": "900372883711340564",
+        "animated": false
+      },
+      {
+        "name": "scrapiDance",
+        "id": "1014786936373776385",
+        "animated": true
+      },
+      {
+        "name": "scrapieRiot",
+        "id": "965553506901688341",
+        "animated": true
+      },
+      {
+        "name": "scrapiEZ",
+        "id": "900372894197100564",
+        "animated": false
+      },
+      {
+        "name": "scrapiF",
+        "id": "900372903843991592",
+        "animated": false
+      },
+      {
+        "name": "scrapiGasm",
+        "id": "900372893362429972",
+        "animated": false
+      },
+      {
+        "name": "scrapiGold",
+        "id": "900372908344475648",
+        "animated": false
+      },
+      {
+        "name": "scrapiHi",
+        "id": "900372889084239974",
+        "animated": false
+      },
+      {
+        "name": "scrapiHype",
+        "id": "900372890283806770",
+        "animated": false
+      },
+      {
+        "name": "scrapiJam",
+        "id": "900372898978598932",
+        "animated": false
+      },
+      {
+        "name": "scrapiJammer",
+        "id": "900372886987108362",
+        "animated": false
+      },
+      {
+        "name": "scrapiJammer",
+        "id": "1014786938856804495",
+        "animated": true
+      },
+      {
+        "name": "scrapiLife",
+        "id": "1066071711268749382",
+        "animated": false
+      },
+      {
+        "name": "scrapiLove",
+        "id": "900372888153120808",
+        "animated": false
+      },
+      {
+        "name": "scrapiMaid",
+        "id": "933859012544458783",
+        "animated": false
+      },
+      {
+        "name": "scrapiMods",
+        "id": "900372891152052314",
+        "animated": false
+      },
+      {
+        "name": "scrapiMoney",
+        "id": "900372909195944026",
+        "animated": false
+      },
+      {
+        "name": "scrapiNoway",
+        "id": "1136751710358995127",
+        "animated": false
+      },
+      {
+        "name": "scrapiNyan",
+        "id": "1488598121998057704",
+        "animated": false
+      },
+      {
+        "name": "scrapiPog",
+        "id": "900372902703157258",
+        "animated": false
+      },
+      {
+        "name": "scrapiReee",
+        "id": "900372901600043028",
+        "animated": false
+      },
+      {
+        "name": "scrapiRiot",
+        "id": "900372887716921414",
+        "animated": false
+      },
+      {
+        "name": "scrapiSad",
+        "id": "900372898160713739",
+        "animated": false
+      },
+      {
+        "name": "scrapiSeagull",
+        "id": "941017985991196672",
+        "animated": false
+      },
+      {
+        "name": "scrapiSeagull",
+        "id": "1014786941411131392",
+        "animated": true
+      },
+      {
+        "name": "scrapiSpeedfun",
+        "id": "992361947343368232",
+        "animated": false
+      },
+      {
+        "name": "scrapiSpin",
+        "id": "900372886987108363",
+        "animated": false
+      },
+      {
+        "name": "scrapiSpin1",
+        "id": "1014786943688659025",
+        "animated": true
+      },
+      {
+        "name": "scrapiSprout",
+        "id": "953052318419525682",
+        "animated": false
+      },
+      {
+        "name": "scrapiStare",
+        "id": "1182655034547257425",
+        "animated": false
+      },
+      {
+        "name": "scrapiSteer",
+        "id": "900372904800305253",
+        "animated": false
+      },
+      {
+        "name": "scrapiToxic",
+        "id": "900372897275731998",
+        "animated": false
+      },
+      {
+        "name": "scrapiTree",
+        "id": "900372896361381908",
+        "animated": false
+      },
+      {
+        "name": "scrapiW",
+        "id": "900372889084239973",
+        "animated": false
+      },
+      {
+        "name": "scrapiWAT",
+        "id": "900372900702453800",
+        "animated": false
+      },
+      {
+        "name": "scrapiZzz",
+        "id": "900372892490022932",
+        "animated": false
+      },
+      {
+        "name": "scurtle",
+        "id": "1193115389501116426",
+        "animated": false
+      },
+      {
+        "name": "Scutie",
+        "id": "1288895934012461128",
+        "animated": false
+      },
+      {
+        "name": "Sedge",
+        "id": "996011733816709161",
+        "animated": false
+      },
+      {
+        "name": "SEXALARM",
+        "id": "1264891525716770890",
+        "animated": true
+      },
+      {
+        "name": "shhh",
+        "id": "1285257843288576145",
+        "animated": false
+      },
+      {
+        "name": "shikanokonokonokokoshitantan",
+        "id": "1247473249978417153",
+        "animated": true
+      },
+      {
+        "name": "Shruge",
+        "id": "1245422753826345083",
+        "animated": false
+      },
+      {
+        "name": "ShyWokege",
+        "id": "981474076759560272",
+        "animated": false
+      },
+      {
+        "name": "simp",
+        "id": "854277272236457984",
+        "animated": false
+      },
+      {
+        "name": "simpalert",
+        "id": "854277272080482314",
+        "animated": false
+      },
+      {
+        "name": "sitt",
+        "id": "1285259069786951681",
+        "animated": false
+      },
+      {
+        "name": "Smartge",
+        "id": "853389403514863626",
+        "animated": false
+      },
+      {
+        "name": "SMHmyhead",
+        "id": "1311351580221636630",
+        "animated": true
+      },
+      {
+        "name": "smirk",
+        "id": "1285257915355107499",
+        "animated": true
+      },
+      {
+        "name": "smug",
+        "id": "854277359078211595",
+        "animated": false
+      },
+      {
+        "name": "snowocar",
+        "id": "1193115161012228208",
+        "animated": false
+      },
+      {
+        "name": "spinning",
+        "id": "1348924182188265514",
+        "animated": true
+      },
+      {
+        "name": "splink",
+        "id": "1192920611136225310",
+        "animated": true
+      },
+      {
+        "name": "Stepbro",
+        "id": "804796368081518622",
+        "animated": false
+      },
+      {
+        "name": "stopthesimp",
+        "id": "854277272009834507",
+        "animated": false
+      },
+      {
+        "name": "Streaming",
+        "id": "1119624087510196384",
+        "animated": true
+      },
+      {
+        "name": "streamOffline",
+        "id": "1134526672943730698",
+        "animated": true
+      },
+      {
+        "name": "Sure",
+        "id": "1264898658189447200",
+        "animated": true
+      },
+      {
+        "name": "sus",
+        "id": "1285257989653270538",
+        "animated": false
+      },
+      {
+        "name": "sus_pension",
+        "id": "969542064939360266",
+        "animated": false
+      },
+      {
+        "name": "sus_travel_full1_loop",
+        "id": "971367005431160842",
+        "animated": false
+      },
+      {
+        "name": "sus_travel_full2_loop",
+        "id": "971367030253047838",
+        "animated": false
+      },
+      {
+        "name": "sus_travel_full3_loop",
+        "id": "971367057373421658",
+        "animated": false
+      },
+      {
+        "name": "Susbedge",
+        "id": "958479081282875442",
+        "animated": false
+      },
+      {
+        "name": "susChicken",
+        "id": "1195375234426093618",
+        "animated": true
+      },
+      {
+        "name": "Susge",
+        "id": "870336752114602014",
+        "animated": false
+      },
+      {
+        "name": "SusgeBusiness",
+        "id": "1133770958864384020",
+        "animated": false
+      },
+      {
+        "name": "Suske",
+        "id": "986176442624782336",
+        "animated": false
+      },
+      {
+        "name": "SUSPEKT",
+        "id": "948303023275401387",
+        "animated": false
+      },
+      {
+        "name": "Suswokege",
+        "id": "958479976116654161",
+        "animated": false
+      },
+      {
+        "name": "Tastyge",
+        "id": "1212164010258993214",
+        "animated": true
+      },
+      {
+        "name": "timetohardresetpc",
+        "id": "1214317820402339990",
+        "animated": true
+      },
+      {
+        "name": "TriHardo",
+        "id": "819872983220092928",
+        "animated": false
+      },
+      {
+        "name": "TrollDespair",
+        "id": "912739929568722954",
+        "animated": false
+      },
+      {
+        "name": "Tuckahomie",
+        "id": "1212534717824503818",
+        "animated": true
+      },
+      {
+        "name": "Tuckge",
+        "id": "958479084676059226",
+        "animated": true
+      },
+      {
+        "name": "TUCKK",
+        "id": "1212533339114971176",
+        "animated": true
+      },
+      {
+        "name": "tuh",
+        "id": "1322691245121863713",
+        "animated": false
+      },
+      {
+        "name": "uhm",
+        "id": "855820464945758209",
+        "animated": false
+      },
+      {
+        "name": "uuh",
+        "id": "1227359541822492753",
+        "animated": true
+      },
+      {
+        "name": "VroomVroom",
+        "id": "1365718413355257937",
+        "animated": true
+      },
+      {
+        "name": "Waiting",
+        "id": "1165199223986327622",
+        "animated": false
+      },
+      {
+        "name": "WaitingForScrapie",
+        "id": "1177709295870161057",
+        "animated": false
+      },
+      {
+        "name": "Wakege",
+        "id": "958481120264069160",
+        "animated": true
+      },
+      {
+        "name": "WakeUp",
+        "id": "1224731236732375040",
+        "animated": true
+      },
+      {
+        "name": "WeebsOut",
+        "id": "917516021865271317",
+        "animated": false
+      },
+      {
+        "name": "Weirdge",
+        "id": "927362417283977317",
+        "animated": false
+      },
+      {
+        "name": "Wellrestedge",
+        "id": "958479081459052614",
+        "animated": false
+      },
+      {
+        "name": "WHAT",
+        "id": "1083777613505495070",
+        "animated": false
+      },
+      {
+        "name": "WHAT",
+        "id": "1193124710817484870",
+        "animated": true
+      },
+      {
+        "name": "WhatTuhFuck",
+        "id": "1322691488131448872",
+        "animated": true
+      },
+      {
+        "name": "WHOMEGALUL",
+        "id": "1241750411312889866",
+        "animated": true
+      },
+      {
+        "name": "WICKED",
+        "id": "819146161167663115",
+        "animated": false
+      },
+      {
+        "name": "WideHardo",
+        "id": "927364556269957170",
+        "animated": false
+      },
+      {
+        "name": "widepeepoHappy",
+        "id": "927364430457622528",
+        "animated": false
+      },
+      {
+        "name": "widepeepoHappyRightHeart",
+        "id": "779065219649110056",
+        "animated": true
+      },
+      {
+        "name": "WideSusge",
+        "id": "1214859878741573632",
+        "animated": true
+      },
+      {
+        "name": "wink",
+        "id": "1322690865658986549",
+        "animated": true
+      },
+      {
+        "name": "Wokayge",
+        "id": "969929361698471977",
+        "animated": false
+      },
+      {
+        "name": "Wokege",
+        "id": "870071056193425478",
+        "animated": false
+      },
+      {
+        "name": "WokegeBusiness",
+        "id": "958479976947126342",
+        "animated": false
+      },
+      {
+        "name": "xdd",
+        "id": "968208771526578216",
+        "animated": false
+      },
+      {
+        "name": "YAA",
+        "id": "946817780106281030",
+        "animated": false
+      },
+      {
+        "name": "YAPPING",
+        "id": "1272855202684338291",
+        "animated": true
+      },
+      {
+        "name": "YEK",
+        "id": "1193201895813156864",
+        "animated": false
+      },
+      {
+        "name": "YEO",
+        "id": "966662381260390420",
+        "animated": false
+      },
+      {
+        "name": "YEP",
+        "id": "819144084949827584",
+        "animated": false
+      },
+      {
+        "name": "yes",
+        "id": "934604746348699648",
+        "animated": false
+      },
+      {
+        "name": "YES",
+        "id": "1227315261061726218",
+        "animated": true
+      },
+      {
+        "name": "YIPPIE",
+        "id": "1285260793088180255",
+        "animated": true
+      },
+      {
+        "name": "yoink",
+        "id": "1193147030118334464",
+        "animated": true
+      }
+    ]
+  },
+  {
+    "name": "Tsoding",
+    "id": "542264318465671168",
+    "icon": "https://cdn.discordapp.com/icons/542264318465671168/0a94c4575480a527073de4ac60b40531.png?size=128",
+    "emojis": [
+      {
+        "name": "3Head",
+        "id": "543420549137956864",
+        "animated": false
+      },
+      {
+        "name": "4HEad",
+        "id": "543420583866531892",
+        "animated": false
+      },
+      {
+        "name": "5Head",
+        "id": "785916759819026513",
+        "animated": false
+      },
+      {
+        "name": "69",
+        "id": "1297838060691783703",
+        "animated": false
+      },
+      {
+        "name": "agony",
+        "id": "1291822205281374300",
+        "animated": false
+      },
+      {
+        "name": "Ahegao",
+        "id": "737647489565458443",
+        "animated": false
+      },
+      {
+        "name": "al",
+        "id": "1076142471425294530",
+        "animated": false
+      },
+      {
+        "name": "AliceWeird",
+        "id": "737641513210609725",
+        "animated": false
+      },
+      {
+        "name": "AlienPls",
+        "id": "898349102188883978",
+        "animated": true
+      },
+      {
+        "name": "alWink",
+        "id": "1093477204140249159",
+        "animated": false
+      },
+      {
+        "name": "AlWinkA",
+        "id": "1291643468845944905",
+        "animated": true
+      },
+      {
+        "name": "angryTux",
+        "id": "1309072491213230100",
+        "animated": false
+      },
+      {
+        "name": "archAYAYA",
+        "id": "719582217147383818",
+        "animated": false
+      },
+      {
+        "name": "asdf",
+        "id": "668242795785486341",
+        "animated": false
+      },
+      {
+        "name": "AYAYA",
+        "id": "543420640003227726",
+        "animated": false
+      },
+      {
+        "name": "AYAYA3",
+        "id": "735155758555201588",
+        "animated": false
+      },
+      {
+        "name": "AYAYAD",
+        "id": "775279615739428865",
+        "animated": false
+      },
+      {
+        "name": "AYAYAHop",
+        "id": "865855212693749760",
+        "animated": true
+      },
+      {
+        "name": "AYAYAHyper",
+        "id": "734523025264869398",
+        "animated": false
+      },
+      {
+        "name": "AYAYAhyper",
+        "id": "1291677721587486730",
+        "animated": true
+      },
+      {
+        "name": "ayayaLove",
+        "id": "860550907234222090",
+        "animated": true
+      },
+      {
+        "name": "AYAYAPOG",
+        "id": "726878041493471343",
+        "animated": false
+      },
+      {
+        "name": "AYAYAS",
+        "id": "726835741946150943",
+        "animated": false
+      },
+      {
+        "name": "AYAYAsip",
+        "id": "1291677733721735260",
+        "animated": true
+      },
+      {
+        "name": "AYAYAWeird",
+        "id": "686060284917710848",
+        "animated": false
+      },
+      {
+        "name": "b_lang",
+        "id": "1377720011380097035",
+        "animated": false
+      },
+      {
+        "name": "banan",
+        "id": "1427373728756662433",
+        "animated": false
+      },
+      {
+        "name": "banhammer",
+        "id": "1296442513275490344",
+        "animated": false
+      },
+      {
+        "name": "based",
+        "id": "1292398302460907570",
+        "animated": false
+      },
+      {
+        "name": "based",
+        "id": "1328649430269956137",
+        "animated": true
+      },
+      {
+        "name": "benger",
+        "id": "1351667745111937044",
+        "animated": false
+      },
+      {
+        "name": "catastrophic",
+        "id": "1312502676679954442",
+        "animated": false
+      },
+      {
+        "name": "catastrophic_animation",
+        "id": "1316809453546373142",
+        "animated": true
+      },
+      {
+        "name": "CatDead",
+        "id": "1292113548658343977",
+        "animated": true
+      },
+      {
+        "name": "catJAM",
+        "id": "1292111983780565003",
+        "animated": true
+      },
+      {
+        "name": "catThink",
+        "id": "1304779714451472414",
+        "animated": false
+      },
+      {
+        "name": "Chager",
+        "id": "1511321511464538213",
+        "animated": false
+      },
+      {
+        "name": "Cheers",
+        "id": "1299601019579269151",
+        "animated": true
+      },
+      {
+        "name": "ChickenHands",
+        "id": "800051353795035197",
+        "animated": false
+      },
+      {
+        "name": "ComradePenger",
+        "id": "1291649484937498625",
+        "animated": true
+      },
+      {
+        "name": "ComradePenger",
+        "id": "1291649644308467753",
+        "animated": false
+      },
+      {
+        "name": "Comradge",
+        "id": "1301152626506858578",
+        "animated": true
+      },
+      {
+        "name": "copeger",
+        "id": "1345713301811630131",
+        "animated": false
+      },
+      {
+        "name": "cowDance",
+        "id": "1310595088984051734",
+        "animated": true
+      },
+      {
+        "name": "dabA",
+        "id": "1296777358774374501",
+        "animated": true
+      },
+      {
+        "name": "dabBlue",
+        "id": "1305313944235278387",
+        "animated": false
+      },
+      {
+        "name": "dabBlueCry",
+        "id": "1305313468257402951",
+        "animated": false
+      },
+      {
+        "name": "dankHug",
+        "id": "771752506794967051",
+        "animated": false
+      },
+      {
+        "name": "denger",
+        "id": "1351613701677121647",
+        "animated": false
+      },
+      {
+        "name": "distortedFace",
+        "id": "1307127477742604288",
+        "animated": false
+      },
+      {
+        "name": "doopfry",
+        "id": "1307751363660484718",
+        "animated": false
+      },
+      {
+        "name": "edge",
+        "id": "1307110627860549702",
+        "animated": false
+      },
+      {
+        "name": "eh",
+        "id": "1291698882765389844",
+        "animated": false
+      },
+      {
+        "name": "elmoF",
+        "id": "1291491235264991254",
+        "animated": true
+      },
+      {
+        "name": "Evil",
+        "id": "567072467508527272",
+        "animated": false
+      },
+      {
+        "name": "EzPepe",
+        "id": "1292112737047937024",
+        "animated": false
+      },
+      {
+        "name": "FeelsBirthdayMan",
+        "id": "665536897270939648",
+        "animated": false
+      },
+      {
+        "name": "FeelsDankMan",
+        "id": "543420577768144927",
+        "animated": false
+      },
+      {
+        "name": "FeelsGoodMan",
+        "id": "1291674433244762143",
+        "animated": false
+      },
+      {
+        "name": "FeelsOkayMan",
+        "id": "543420596906885141",
+        "animated": false
+      },
+      {
+        "name": "FeelsOldMan",
+        "id": "707153386515988530",
+        "animated": false
+      },
+      {
+        "name": "FeelsWeirdManW",
+        "id": "543420610420932608",
+        "animated": false
+      },
+      {
+        "name": "FeelsWeirdManWL",
+        "id": "740178306762014811",
+        "animated": false
+      },
+      {
+        "name": "FeelsYoungMan",
+        "id": "1299115174980227154",
+        "animated": false
+      },
+      {
+        "name": "fortnite",
+        "id": "1128461389237862470",
+        "animated": false
+      },
+      {
+        "name": "frfr",
+        "id": "1324324056476155964",
+        "animated": false
+      },
+      {
+        "name": "Frozin",
+        "id": "905258896485150811",
+        "animated": false
+      },
+      {
+        "name": "gachiGASM",
+        "id": "543420641563508746",
+        "animated": false
+      },
+      {
+        "name": "Gigachad",
+        "id": "1292112350958325791",
+        "animated": false
+      },
+      {
+        "name": "github",
+        "id": "1457092177799942285",
+        "animated": false
+      },
+      {
+        "name": "Gonger",
+        "id": "1283141045114376232",
+        "animated": false
+      },
+      {
+        "name": "grrr",
+        "id": "1293136409674252319",
+        "animated": false
+      },
+      {
+        "name": "HandsUp",
+        "id": "543420589449281537",
+        "animated": false
+      },
+      {
+        "name": "happi",
+        "id": "1303073191274614858",
+        "animated": true
+      },
+      {
+        "name": "hasAYAYA",
+        "id": "713072920347279411",
+        "animated": false
+      },
+      {
+        "name": "hesrightyouknow",
+        "id": "1375502245008900207",
+        "animated": false
+      },
+      {
+        "name": "hidethepain",
+        "id": "1307523430182162574",
+        "animated": false
+      },
+      {
+        "name": "Hmmm",
+        "id": "805457746811813919",
+        "animated": false
+      },
+      {
+        "name": "HmmmD",
+        "id": "823119356581642280",
+        "animated": false
+      },
+      {
+        "name": "HYPERS",
+        "id": "543420620529205268",
+        "animated": false
+      },
+      {
+        "name": "jblowDab",
+        "id": "1304874453267779615",
+        "animated": false
+      },
+      {
+        "name": "jblowHeadpalm",
+        "id": "1291842884475027546",
+        "animated": false
+      },
+      {
+        "name": "jblowJustAnotherDay",
+        "id": "1294691104335069256",
+        "animated": false
+      },
+      {
+        "name": "jblowThisAgain",
+        "id": "1307089675122643055",
+        "animated": false
+      },
+      {
+        "name": "jblowYourMind",
+        "id": "1298763199968968764",
+        "animated": true
+      },
+      {
+        "name": "Jebaited",
+        "id": "825792911781920829",
+        "animated": false
+      },
+      {
+        "name": "Kapp",
+        "id": "543420634571735047",
+        "animated": false
+      },
+      {
+        "name": "Kappger",
+        "id": "1508497804111380631",
+        "animated": false
+      },
+      {
+        "name": "KashaHard",
+        "id": "1298978196758335592",
+        "animated": true
+      },
+      {
+        "name": "kekree",
+        "id": "1292632286419750963",
+        "animated": true
+      },
+      {
+        "name": "KEKW",
+        "id": "826376132910907402",
+        "animated": false
+      },
+      {
+        "name": "kekwCry",
+        "id": "1291491222363308177",
+        "animated": false
+      },
+      {
+        "name": "KKoaie",
+        "id": "1529146581893382154",
+        "animated": false
+      },
+      {
+        "name": "KKollega",
+        "id": "1298221703889027102",
+        "animated": false
+      },
+      {
+        "name": "KKomrade",
+        "id": "543420613990154240",
+        "animated": false
+      },
+      {
+        "name": "KKona",
+        "id": "666347283289341963",
+        "animated": false
+      },
+      {
+        "name": "KKool",
+        "id": "1298574050221883412",
+        "animated": true
+      },
+      {
+        "name": "KKozak",
+        "id": "1019939038414778388",
+        "animated": false
+      },
+      {
+        "name": "KKraut",
+        "id": "781192544364920852",
+        "animated": false
+      },
+      {
+        "name": "KKroissant",
+        "id": "916270205032886302",
+        "animated": false
+      },
+      {
+        "name": "koilNo",
+        "id": "1293227891017908338",
+        "animated": true
+      },
+      {
+        "name": "koilSpin",
+        "id": "1293227909531570231",
+        "animated": true
+      },
+      {
+        "name": "koilYes",
+        "id": "1293227881320677387",
+        "animated": true
+      },
+      {
+        "name": "LinuxTriggered",
+        "id": "894641175426924624",
+        "animated": true
+      },
+      {
+        "name": "LUE",
+        "id": "1291435281794334850",
+        "animated": false
+      },
+      {
+        "name": "LULW",
+        "id": "543420553021882371",
+        "animated": false
+      },
+      {
+        "name": "madge",
+        "id": "1308322834837409812",
+        "animated": false
+      },
+      {
+        "name": "Malger",
+        "id": "1295315007713841204",
+        "animated": false
+      },
+      {
+        "name": "mhmYes",
+        "id": "1292813938710286368",
+        "animated": true
+      },
+      {
+        "name": "monkaGIGA",
+        "id": "735061896096514078",
+        "animated": false
+      },
+      {
+        "name": "monkaMEGA",
+        "id": "543420625524490240",
+        "animated": false
+      },
+      {
+        "name": "monkaS",
+        "id": "542430477131317258",
+        "animated": false
+      },
+      {
+        "name": "monkaSoap",
+        "id": "689475543074209844",
+        "animated": true
+      },
+      {
+        "name": "MonkaSSS",
+        "id": "1310242096808202280",
+        "animated": false
+      },
+      {
+        "name": "MONKERS",
+        "id": "702185841514119278",
+        "animated": false
+      },
+      {
+        "name": "mugger",
+        "id": "1355559325225058354",
+        "animated": false
+      },
+      {
+        "name": "ney",
+        "id": "1291831505966071930",
+        "animated": false
+      },
+      {
+        "name": "nono",
+        "id": "1297228848546709597",
+        "animated": true
+      },
+      {
+        "name": "nowaybro",
+        "id": "1291426563614707713",
+        "animated": true
+      },
+      {
+        "name": "noxWhat",
+        "id": "802917291716902913",
+        "animated": false
+      },
+      {
+        "name": "NyanSmug",
+        "id": "734738417619042375",
+        "animated": false
+      },
+      {
+        "name": "OK",
+        "id": "1310263860258803742",
+        "animated": false
+      },
+      {
+        "name": "Okayge",
+        "id": "1348738111974412398",
+        "animated": false
+      },
+      {
+        "name": "OkaygeBusiness",
+        "id": "1381350971925332068",
+        "animated": false
+      },
+      {
+        "name": "OMEGALUL",
+        "id": "720526689859272704",
+        "animated": false
+      },
+      {
+        "name": "OMGScoots",
+        "id": "543420579823353882",
+        "animated": false
+      },
+      {
+        "name": "oof",
+        "id": "1291426727964442738",
+        "animated": false
+      },
+      {
+        "name": "PagChomp",
+        "id": "543420637423730730",
+        "animated": false
+      },
+      {
+        "name": "PagMan",
+        "id": "1291695267250180116",
+        "animated": false
+      },
+      {
+        "name": "pajaS",
+        "id": "1310526011510620231",
+        "animated": false
+      },
+      {
+        "name": "party",
+        "id": "1293469813900840963",
+        "animated": true
+      },
+      {
+        "name": "patcheese",
+        "id": "1364952153344704533",
+        "animated": true
+      },
+      {
+        "name": "patjs",
+        "id": "1379407744490143766",
+        "animated": true
+      },
+      {
+        "name": "PatrickDab",
+        "id": "543420557870235648",
+        "animated": false
+      },
+      {
+        "name": "PauseChamp",
+        "id": "791553823750881280",
+        "animated": false
+      },
+      {
+        "name": "peepos",
+        "id": "1303105863396884520",
+        "animated": true
+      },
+      {
+        "name": "peepoTwerk",
+        "id": "1296807932079640649",
+        "animated": true
+      },
+      {
+        "name": "peepoVanish",
+        "id": "1297897322960654397",
+        "animated": true
+      },
+      {
+        "name": "Penger",
+        "id": "1280525625391583338",
+        "animated": false
+      },
+      {
+        "name": "PengerAmaze",
+        "id": "1291648920463736833",
+        "animated": true
+      },
+      {
+        "name": "PengerGiga",
+        "id": "1291648022148681779",
+        "animated": false
+      },
+      {
+        "name": "PengerHeart",
+        "id": "1292572085541142558",
+        "animated": false
+      },
+      {
+        "name": "PengerMagic",
+        "id": "1291648953489555509",
+        "animated": true
+      },
+      {
+        "name": "PengerShake",
+        "id": "1291648069808558152",
+        "animated": true
+      },
+      {
+        "name": "pepeCute",
+        "id": "1295333726343139349",
+        "animated": false
+      },
+      {
+        "name": "pepeDab",
+        "id": "1283144200937930793",
+        "animated": false
+      },
+      {
+        "name": "Pepega",
+        "id": "543420581262131221",
+        "animated": false
+      },
+      {
+        "name": "pepege",
+        "id": "620003683203285022",
+        "animated": false
+      },
+      {
+        "name": "PepeHands",
+        "id": "543420627432767504",
+        "animated": false
+      },
+      {
+        "name": "pepehba",
+        "id": "823196082392530975",
+        "animated": false
+      },
+      {
+        "name": "pepeL",
+        "id": "1339960246151549012",
+        "animated": false
+      },
+      {
+        "name": "PepeLaughW",
+        "id": "1309602253438451712",
+        "animated": false
+      },
+      {
+        "name": "pepeLove",
+        "id": "1291426848512934030",
+        "animated": false
+      },
+      {
+        "name": "Pepepains",
+        "id": "822727597019758592",
+        "animated": false
+      },
+      {
+        "name": "PepePointLaugh",
+        "id": "1292479064908759143",
+        "animated": false
+      },
+      {
+        "name": "pepeThink",
+        "id": "1305311801960828939",
+        "animated": false
+      },
+      {
+        "name": "PETTHEPHP",
+        "id": "735135464125628546",
+        "animated": true
+      },
+      {
+        "name": "phpHop",
+        "id": "555328450840231986",
+        "animated": true
+      },
+      {
+        "name": "PHPotato",
+        "id": "713161952490160238",
+        "animated": false
+      },
+      {
+        "name": "ping",
+        "id": "777109447600111656",
+        "animated": false
+      },
+      {
+        "name": "pingRage",
+        "id": "1310638851349545012",
+        "animated": true
+      },
+      {
+        "name": "PlanetZezin",
+        "id": "1301158209297321985",
+        "animated": true
+      },
+      {
+        "name": "Pog",
+        "id": "543420629316272128",
+        "animated": false
+      },
+      {
+        "name": "Pogey",
+        "id": "659365797868601364",
+        "animated": false
+      },
+      {
+        "name": "POGGERS",
+        "id": "543420632474451988",
+        "animated": false
+      },
+      {
+        "name": "Pogomega",
+        "id": "647558571340595212",
+        "animated": false
+      },
+      {
+        "name": "PogU",
+        "id": "655198067271663630",
+        "animated": false
+      },
+      {
+        "name": "PoiPoi",
+        "id": "865481212668018689",
+        "animated": false
+      },
+      {
+        "name": "policeBear",
+        "id": "1294224816806690828",
+        "animated": true
+      },
+      {
+        "name": "PongerWizard",
+        "id": "1291677943239540736",
+        "animated": false
+      },
+      {
+        "name": "ppL",
+        "id": "605028497072586752",
+        "animated": false
+      },
+      {
+        "name": "reee",
+        "id": "1308322926688206870",
+        "animated": true
+      },
+      {
+        "name": "REEeee",
+        "id": "543420550551306240",
+        "animated": false
+      },
+      {
+        "name": "REEEEE",
+        "id": "726878041359515648",
+        "animated": false
+      },
+      {
+        "name": "reximAngery",
+        "id": "1291458074078609459",
+        "animated": false
+      },
+      {
+        "name": "reximBased",
+        "id": "1312180102288769044",
+        "animated": false
+      },
+      {
+        "name": "reximBrothaEww",
+        "id": "1294235538836164678",
+        "animated": false
+      },
+      {
+        "name": "reximBrothaEww",
+        "id": "1309540714522349568",
+        "animated": false
+      },
+      {
+        "name": "reximBrothaEwwA",
+        "id": "1309539334793199616",
+        "animated": true
+      },
+      {
+        "name": "reximBrothaEwwCaptioned",
+        "id": "1310355510456750130",
+        "animated": true
+      },
+      {
+        "name": "reximCheers",
+        "id": "1292461385464414258",
+        "animated": false
+      },
+      {
+        "name": "reximCheersA",
+        "id": "1292460223658725426",
+        "animated": true
+      },
+      {
+        "name": "reximChefKiss",
+        "id": "1295802491258273908",
+        "animated": true
+      },
+      {
+        "name": "reximDab",
+        "id": "1291462011904987176",
+        "animated": true
+      },
+      {
+        "name": "reximDoContinue",
+        "id": "1294235551263625260",
+        "animated": false
+      },
+      {
+        "name": "reximEww",
+        "id": "1297162655437553697",
+        "animated": true
+      },
+      {
+        "name": "reximFlashbang",
+        "id": "1292425827597811832",
+        "animated": true
+      },
+      {
+        "name": "reximGrab",
+        "id": "1291459637211566130",
+        "animated": true
+      },
+      {
+        "name": "reximHahaWell",
+        "id": "1291458084178235504",
+        "animated": false
+      },
+      {
+        "name": "reximHolyShit",
+        "id": "1298922247909675048",
+        "animated": true
+      },
+      {
+        "name": "reximJudge",
+        "id": "1294235512856383488",
+        "animated": false
+      },
+      {
+        "name": "reximNo",
+        "id": "1304749064096710719",
+        "animated": false
+      },
+      {
+        "name": "reximNotMadJustDisappointed",
+        "id": "1305098590984863775",
+        "animated": false
+      },
+      {
+        "name": "reximRave",
+        "id": "1291458064377188472",
+        "animated": true
+      },
+      {
+        "name": "reximSubModeOn",
+        "id": "1301633061263249490",
+        "animated": true
+      },
+      {
+        "name": "reximThumbsUp",
+        "id": "1291460944114749440",
+        "animated": true
+      },
+      {
+        "name": "reximThumbsUp2",
+        "id": "1292631916050251836",
+        "animated": false
+      },
+      {
+        "name": "rocketDown",
+        "id": "1352278897630117929",
+        "animated": false
+      },
+      {
+        "name": "sad",
+        "id": "1291432960947650643",
+        "animated": false
+      },
+      {
+        "name": "Sadge",
+        "id": "870351165748039721",
+        "animated": false
+      },
+      {
+        "name": "salute",
+        "id": "1293179508119179316",
+        "animated": false
+      },
+      {
+        "name": "Saluteger",
+        "id": "1305465881467293726",
+        "animated": false
+      },
+      {
+        "name": "Scienceger",
+        "id": "1384091970074443897",
+        "animated": true
+      },
+      {
+        "name": "ShinobuWeird",
+        "id": "737641798226411641",
+        "animated": false
+      },
+      {
+        "name": "Shirley",
+        "id": "1422946140906590228",
+        "animated": false
+      },
+      {
+        "name": "shonk",
+        "id": "1328044578959396895",
+        "animated": false
+      },
+      {
+        "name": "shrug",
+        "id": "1291432987900252230",
+        "animated": false
+      },
+      {
+        "name": "Slapp",
+        "id": "876737511915933717",
+        "animated": true
+      },
+      {
+        "name": "slavPls",
+        "id": "1294712004086468658",
+        "animated": true
+      },
+      {
+        "name": "SmoothPenger",
+        "id": "1280781781250871316",
+        "animated": false
+      },
+      {
+        "name": "SmoothPengernal",
+        "id": "1280781828726194237",
+        "animated": false
+      },
+      {
+        "name": "Suitger",
+        "id": "1291869025202212988",
+        "animated": false
+      },
+      {
+        "name": "SuitgerWalk",
+        "id": "1291649325276856341",
+        "animated": true
+      },
+      {
+        "name": "suskell",
+        "id": "1312801124490936351",
+        "animated": false
+      },
+      {
+        "name": "Teager",
+        "id": "1291649017939234889",
+        "animated": true
+      },
+      {
+        "name": "Teager",
+        "id": "1291649166522581012",
+        "animated": false
+      },
+      {
+        "name": "TheVoices",
+        "id": "1306604167682592839",
+        "animated": true
+      },
+      {
+        "name": "thumbsUpCool",
+        "id": "1304466203250786355",
+        "animated": false
+      },
+      {
+        "name": "thunk",
+        "id": "1294226481916153907",
+        "animated": false
+      },
+      {
+        "name": "true",
+        "id": "1375502295298605198",
+        "animated": false
+      },
+      {
+        "name": "tsodinAngery",
+        "id": "720299843335225404",
+        "animated": false
+      },
+      {
+        "name": "tsodinAround",
+        "id": "860376386702802944",
+        "animated": true
+      },
+      {
+        "name": "tsodinAwoo",
+        "id": "917164950844223488",
+        "animated": false
+      },
+      {
+        "name": "tsodinAYAYA",
+        "id": "799319519553126442",
+        "animated": false
+      },
+      {
+        "name": "tsodinBabushka",
+        "id": "1141458411259703296",
+        "animated": false
+      },
+      {
+        "name": "tsodinBlackout",
+        "id": "1305865461669302325",
+        "animated": false
+      },
+      {
+        "name": "tsodinBlank",
+        "id": "1156001113015853067",
+        "animated": false
+      },
+      {
+        "name": "tsodinBlush",
+        "id": "939915181578928218",
+        "animated": false
+      },
+      {
+        "name": "tsodinBobRoss",
+        "id": "1009308255853482025",
+        "animated": false
+      },
+      {
+        "name": "tsodinCat",
+        "id": "921373016791851028",
+        "animated": false
+      },
+      {
+        "name": "tsodinChad",
+        "id": "1016389689856507924",
+        "animated": false
+      },
+      {
+        "name": "tsodinChefKiss",
+        "id": "1298245828741173268",
+        "animated": false
+      },
+      {
+        "name": "tsodinClown",
+        "id": "835194597071126608",
+        "animated": false
+      },
+      {
+        "name": "tsodinClueless",
+        "id": "1176669598490304633",
+        "animated": false
+      },
+      {
+        "name": "tsodinCook",
+        "id": "1073203046265397248",
+        "animated": false
+      },
+      {
+        "name": "tsodinCool",
+        "id": "685150061600047257",
+        "animated": false
+      },
+      {
+        "name": "tsodinCry",
+        "id": "799346148858265660",
+        "animated": false
+      },
+      {
+        "name": "tsodinCry",
+        "id": "799581910602088463",
+        "animated": false
+      },
+      {
+        "name": "tsodinCute",
+        "id": "908286875729551360",
+        "animated": false
+      },
+      {
+        "name": "tsodinD",
+        "id": "801156081962713098",
+        "animated": false
+      },
+      {
+        "name": "tsodinD",
+        "id": "801181999695790100",
+        "animated": false
+      },
+      {
+        "name": "tsodinDizzy",
+        "id": "1188920849068208258",
+        "animated": false
+      },
+      {
+        "name": "tsodinDoomer",
+        "id": "924981524980457502",
+        "animated": false
+      },
+      {
+        "name": "tsodinDream",
+        "id": "907971012010848258",
+        "animated": false
+      },
+      {
+        "name": "tsodinEmo",
+        "id": "914868284753592440",
+        "animated": false
+      },
+      {
+        "name": "tsodinEvil",
+        "id": "1292017483942723595",
+        "animated": false
+      },
+      {
+        "name": "tsodinExquisite",
+        "id": "863821189642059807",
+        "animated": false
+      },
+      {
+        "name": "tsodinEZ",
+        "id": "905897108752699454",
+        "animated": false
+      },
+      {
+        "name": "tsodinFeed",
+        "id": "672564972815122472",
+        "animated": false
+      },
+      {
+        "name": "tsodinFeels",
+        "id": "604799324664102913",
+        "animated": false
+      },
+      {
+        "name": "tsodinFeels",
+        "id": "807167966546100236",
+        "animated": false
+      },
+      {
+        "name": "tsodinFeelsL",
+        "id": "1342205925976445058",
+        "animated": false
+      },
+      {
+        "name": "tsodinFeelsRipple",
+        "id": "1291485193873395756",
+        "animated": true
+      },
+      {
+        "name": "tsodinFlushed",
+        "id": "815266986564780032",
+        "animated": false
+      },
+      {
+        "name": "tsodinFlushed",
+        "id": "892421029421514752",
+        "animated": false
+      },
+      {
+        "name": "tsodinFrozen",
+        "id": "1008465383063302284",
+        "animated": false
+      },
+      {
+        "name": "tsodinGasm",
+        "id": "665204887931322387",
+        "animated": false
+      },
+      {
+        "name": "tsodinGasm",
+        "id": "807145320168554516",
+        "animated": false
+      },
+      {
+        "name": "tsodinGIGA",
+        "id": "906274709560258640",
+        "animated": false
+      },
+      {
+        "name": "tsodinGone",
+        "id": "648526641504714782",
+        "animated": false
+      },
+      {
+        "name": "tsodinGone",
+        "id": "1168690528955682816",
+        "animated": false
+      },
+      {
+        "name": "tsodinGPL",
+        "id": "646098307130720307",
+        "animated": false
+      },
+      {
+        "name": "tsodingSilly",
+        "id": "1378002048393543842",
+        "animated": false
+      },
+      {
+        "name": "tsodinHappy",
+        "id": "692514155437097000",
+        "animated": false
+      },
+      {
+        "name": "tsodinHehe",
+        "id": "995006145989189673",
+        "animated": false
+      },
+      {
+        "name": "tsodinHmmm",
+        "id": "917174460459667496",
+        "animated": false
+      },
+      {
+        "name": "tsodinHmmmD",
+        "id": "917174812441477150",
+        "animated": false
+      },
+      {
+        "name": "tsodinHmpf",
+        "id": "908286361025519676",
+        "animated": false
+      },
+      {
+        "name": "tsodinHoldingBackTears",
+        "id": "1074259910914752633",
+        "animated": false
+      },
+      {
+        "name": "tsodinHuh",
+        "id": "1294720187819622421",
+        "animated": false
+      },
+      {
+        "name": "tsodinHuhH",
+        "id": "1295464854148223186",
+        "animated": false
+      },
+      {
+        "name": "tsodinHyper",
+        "id": "641264264824356873",
+        "animated": false
+      },
+      {
+        "name": "tsodinIsntThatPog",
+        "id": "1035980099981410404",
+        "animated": false
+      },
+      {
+        "name": "tsodinJepog",
+        "id": "1101172720001101834",
+        "animated": false
+      },
+      {
+        "name": "tsodinJS",
+        "id": "542590831597584384",
+        "animated": false
+      },
+      {
+        "name": "tsodinKomrade",
+        "id": "542590829194117120",
+        "animated": false
+      },
+      {
+        "name": "tsodinKuteSleep",
+        "id": "1084976911169634324",
+        "animated": false
+      },
+      {
+        "name": "tsodinLetsago",
+        "id": "958423284041547796",
+        "animated": false
+      },
+      {
+        "name": "tsodinLetsastop",
+        "id": "1073929396970344570",
+        "animated": false
+      },
+      {
+        "name": "tsodinLove",
+        "id": "1141451436337672274",
+        "animated": false
+      },
+      {
+        "name": "tsodinMustache",
+        "id": "1105506239347163258",
+        "animated": false
+      },
+      {
+        "name": "tsodinNyaa",
+        "id": "1437107389718593666",
+        "animated": false
+      },
+      {
+        "name": "tsodinOhNo",
+        "id": "1077573752352686102",
+        "animated": false
+      },
+      {
+        "name": "tsodinOldSob",
+        "id": "1294726855831847082",
+        "animated": false
+      },
+      {
+        "name": "tsodinOoo",
+        "id": "940719886571810887",
+        "animated": false
+      },
+      {
+        "name": "tsodinPag",
+        "id": "667115283319619588",
+        "animated": false
+      },
+      {
+        "name": "tsodinPause",
+        "id": "799316843767660584",
+        "animated": false
+      },
+      {
+        "name": "tsodinPause",
+        "id": "799340469019475998",
+        "animated": false
+      },
+      {
+        "name": "tsodinPick",
+        "id": "976149583031861268",
+        "animated": false
+      },
+      {
+        "name": "tsodinPog",
+        "id": "796788674523824158",
+        "animated": false
+      },
+      {
+        "name": "tsodinPog",
+        "id": "846138682050347100",
+        "animated": false
+      },
+      {
+        "name": "tsodinPogChamp",
+        "id": "660212224626917386",
+        "animated": false
+      },
+      {
+        "name": "tsodinPogging",
+        "id": "800410281981378581",
+        "animated": true
+      },
+      {
+        "name": "tsodinPogging",
+        "id": "892428862808535091",
+        "animated": false
+      },
+      {
+        "name": "tsodinRly",
+        "id": "833813652594229328",
+        "animated": false
+      },
+      {
+        "name": "tsodinS",
+        "id": "801160877725712385",
+        "animated": false
+      },
+      {
+        "name": "tsodinScream",
+        "id": "1064942799390261268",
+        "animated": false
+      },
+      {
+        "name": "tsodinSir",
+        "id": "799340470441476106",
+        "animated": false
+      },
+      {
+        "name": "tsodinSleep",
+        "id": "752722620524265592",
+        "animated": false
+      },
+      {
+        "name": "tsodinSleep",
+        "id": "879474566253133864",
+        "animated": false
+      },
+      {
+        "name": "tsodinSmirk",
+        "id": "1287140414326964304",
+        "animated": false
+      },
+      {
+        "name": "tsodinSmug",
+        "id": "796788673331986432",
+        "animated": false
+      },
+      {
+        "name": "tsodinSmug",
+        "id": "879478566914490489",
+        "animated": false
+      },
+      {
+        "name": "tsodinSurprised",
+        "id": "939977610698571826",
+        "animated": false
+      },
+      {
+        "name": "tsodinSus",
+        "id": "940724160680845373",
+        "animated": false
+      },
+      {
+        "name": "tsodinTea",
+        "id": "721573365604679713",
+        "animated": false
+      },
+      {
+        "name": "tsodinTea",
+        "id": "1292839448383459379",
+        "animated": false
+      },
+      {
+        "name": "tsodinU",
+        "id": "799340471385849897",
+        "animated": false
+      },
+      {
+        "name": "tsodinVillain",
+        "id": "1020467223669788682",
+        "animated": false
+      },
+      {
+        "name": "tsodinVim",
+        "id": "799581911735468043",
+        "animated": false
+      },
+      {
+        "name": "tsodinW",
+        "id": "641264261808652292",
+        "animated": false
+      },
+      {
+        "name": "tsodinW",
+        "id": "1091409557399543838",
+        "animated": false
+      },
+      {
+        "name": "tsodinWeeb",
+        "id": "799340467644923923",
+        "animated": false
+      },
+      {
+        "name": "tsodinWeird",
+        "id": "799321253323472906",
+        "animated": false
+      },
+      {
+        "name": "tsodinWeird",
+        "id": "799340466985500723",
+        "animated": false
+      },
+      {
+        "name": "tsodinWizardOfZoz",
+        "id": "1212005224504623154",
+        "animated": false
+      },
+      {
+        "name": "tsodinYawn",
+        "id": "1085765269022052393",
+        "animated": false
+      },
+      {
+        "name": "tsodinYep",
+        "id": "996169110654296084",
+        "animated": false
+      },
+      {
+        "name": "tsodinYoo",
+        "id": "939938934094454804",
+        "animated": false
+      },
+      {
+        "name": "tsodinZaek",
+        "id": "1065310966742515763",
+        "animated": false
+      },
+      {
+        "name": "Tsus",
+        "id": "845204452046929921",
+        "animated": false
+      },
+      {
+        "name": "UKKona",
+        "id": "543420601050857472",
+        "animated": false
+      },
+      {
+        "name": "urmom",
+        "id": "1293116248279879712",
+        "animated": false
+      },
+      {
+        "name": "uwu",
+        "id": "1376488915787190293",
+        "animated": false
+      },
+      {
+        "name": "vanish",
+        "id": "1291486671359053835",
+        "animated": false
+      },
+      {
+        "name": "wakege",
+        "id": "1303646297672122410",
+        "animated": false
+      },
+      {
+        "name": "whatsGOingOn",
+        "id": "1297992374617903164",
+        "animated": false
+      },
+      {
+        "name": "WindowsXP",
+        "id": "543420563360710656",
+        "animated": false
+      },
+      {
+        "name": "wtf",
+        "id": "1291433194536566874",
+        "animated": false
+      },
+      {
+        "name": "WutFace",
+        "id": "676529710280343582",
+        "animated": false
+      },
+      {
+        "name": "xdxssxdss",
+        "id": "1291433180833779742",
+        "animated": false
+      },
+      {
+        "name": "ye",
+        "id": "989858284393627658",
+        "animated": false
+      },
+      {
+        "name": "YEP",
+        "id": "781821272803377174",
+        "animated": false
+      },
+      {
+        "name": "yipee",
+        "id": "1291426655096799273",
+        "animated": true
+      },
+      {
+        "name": "Zezin",
+        "id": "1176858190613332028",
+        "animated": false
+      },
+      {
+        "name": "zezinMindBlown2",
+        "id": "1291451186989371422",
+        "animated": false
+      },
+      {
+        "name": "zezinThinking",
+        "id": "1219404547865444452",
+        "animated": false
+      },
+      {
+        "name": "zozge",
+        "id": "1552825126129639535",
+        "animated": false
+      }
+    ]
+  }
+]

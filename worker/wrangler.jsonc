@@ -16,6 +16,46 @@
       "custom_domain": true
     },
     {
+      "pattern": "emoji.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "emojis.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "emote.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "emotes.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "xn--use-k113bda.emoji.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "xn--here-4h63cea.emojis.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "xn--use-k113bda.emote.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "xn--here-4h63cea.emotes.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
       "pattern": "xn--i77h.338959.xyz",
       "zone_name": "338959.xyz",
       "custom_domain": true
