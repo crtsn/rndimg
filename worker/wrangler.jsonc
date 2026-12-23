@@ -9,6 +9,13 @@
   "placement": {
     "mode": "smart"
   },
+  "rules": [
+    {
+      "type": "Text",
+      "globs": ["**/*.html"],
+      "fallthrough": true
+    }
+  ],
   "routes": [
     {
       "pattern": "338959.xyz",
@@ -41,7 +48,17 @@
       "custom_domain": true
     },
     {
+      "pattern": "xn--use-k113bda.emojis.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
       "pattern": "xn--here-4h63cea.emojis.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "xn--here-4h63cea.emoji.338959.xyz",
       "zone_name": "338959.xyz",
       "custom_domain": true
     },
@@ -51,7 +68,17 @@
       "custom_domain": true
     },
     {
+      "pattern": "xn--use-k113bda.emotes.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
       "pattern": "xn--here-4h63cea.emotes.338959.xyz",
+      "zone_name": "338959.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "xn--here-4h63cea.emote.338959.xyz",
       "zone_name": "338959.xyz",
       "custom_domain": true
     },

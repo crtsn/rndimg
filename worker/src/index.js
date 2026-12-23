@@ -1,4 +1,5 @@
 import guilds from './guilds.json';
+import emojiListHtml from './emoji-list.html';
 import audioAssets from './audio_assets.json';
 import speechWasm from './speech.wasm';
 import createSpeechModule from './speech.js';
@@ -20,10 +21,8 @@ const TEEN_WORDS = ['ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen'
 const TENS_WORDS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
 const carrotFrame = decodeBase64(audioAssets.video);
 const emote_ids = buildEmotePool();
-const routedEmotesById = new Map(emote_ids.map(emote => [emote.id, emote]));
 const animatedEmotes = emote_ids.filter(emote => emote.animated);
 const namedEmotes = [...emote_ids].sort((a, b) => b.routeName.length - a.routeName.length);
-const emojiListHtml = buildEmojiListHtml();
 const opusDecoderConfig = {
   decoderConfig: {
     codec: 'opus',
@@ -155,52 +154,6 @@ function serveEmojiList(request, status) {
   });
 }
 
-function buildEmojiListHtml() {
-  const sections = [...guilds]
-    .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }))
-    .map(guild => {
-      const links = [...guild.emojis]
-        .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }))
-        .map(emote => {
-          const routeName = routedEmotesById.get(emote.id)?.routeName ?? emote.name;
-          const previewUrl = getDiscordEmoteUrl(emote.id, emote.animated, 96).replace('&', '&amp;');
-          const nameUrl = `/${encodeURIComponent(routeName)}`;
-          const alias = routeName === emote.name ? '' : `<span class="alias">route: ${escapeHtml(routeName)}</span>`;
-          return `<li><a class="preview" href="${nameUrl}"><img src="${previewUrl}" alt="" width="48" height="48" loading="lazy"></a><div><span>${escapeHtml(emote.name)}</span>${alias}<span class="id">${emote.id}</span></div></li>`;
-        })
-        .join('');
-      const icon = guild.icon
-        ? `<img class="guild-icon" src="${escapeHtml(guild.icon)}" alt="" width="64" height="64" loading="lazy">`
-        : '';
-      return `<section><header>${icon}<div><h2>${escapeHtml(guild.name)}</h2><span>${guild.emojis.length} emojis</span></div></header><ul>${links}</ul></section>`;
-    })
-    .join('');
-  return `<!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emoji list</title>
-<style>
-  body { max-width: 72rem; margin: 2rem auto; padding: 0 1rem; font: 16px/1.5 monospace; }
-  section { margin: 3rem 0; }
-  header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
-  h2 { margin: 0; }
-  header span { color: #666; }
-  .guild-icon { border-radius: 20%; object-fit: cover; }
-  ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: .75rem; padding: 0; list-style: none; }
-  li { display: flex; align-items: center; gap: .75rem; min-width: 0; }
-  .preview { display: flex; flex: 0 0 48px; }
-  li div { display: flex; min-width: 0; flex-direction: column; overflow-wrap: anywhere; user-select: text; }
-  .id { color: #666; font-size: .75rem; }
-  .alias { color: #805500; font-size: .75rem; }
-  img { object-fit: contain; }
-</style>
-<h1>Emoji list</h1>
-<p>${emote_ids.length} known emojis from ${guilds.length} servers. Open one by name or ID.</p>
-${sections}
-</html>`;
-}
-
 function buildEmotePool() {
   const ids = new Set();
   const nameCounts = new Map();
@@ -227,18 +180,8 @@ function buildEmotePool() {
 function isEmojiHost(host) {
   const labels = host.split('.');
   return EMOJI_HOSTS.has(labels[0]) ||
-    (labels[0] === 'xn--use-k113bda' && (labels[1] === 'emoji' || labels[1] === 'emote')) ||
-    (labels[0] === 'xn--here-4h63cea' && (labels[1] === 'emojis' || labels[1] === 'emotes'));
-}
-
-function escapeHtml(value) {
-  return String(value).replace(/[&<>"']/g, character => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#39;'
-  })[character]);
+    (labels[0] === 'xn--use-k113bda' && EMOJI_HOSTS.has(labels[1])) ||
+    (labels[0] === 'xn--here-4h63cea' && EMOJI_HOSTS.has(labels[1]));
 }
 
 async function serveSpeechVideo(request, url, path, ctx) {

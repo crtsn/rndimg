@@ -3,6 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
+    "generate:emoji-html": "node scripts/generate_emoji_html.js",
+    "predeploy": "npm run generate:emoji-html",
     "deploy": "wrangler deploy",
     "dev": "wrangler dev",
     "start": "wrangler dev"
